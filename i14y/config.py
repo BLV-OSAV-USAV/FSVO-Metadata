@@ -12,6 +12,7 @@ PUBLIC_SERVICES_DATA_PATH = DATA_DIR / "publicservices" / "publicservices.json"
 # Nur diese dct:identifier für I14Y berücksichtigen. Eine leere Liste übermittelt nichts.
 I14Y_DATASET_IDENTIFIERS: set[str] = {
      "FSVO_D00001",
+     "FSVO_D00042"
 }
 
 ###########################################
