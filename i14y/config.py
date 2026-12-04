@@ -14,9 +14,39 @@ PUBLIC_SERVICES_DATA_PATH = DATA_DIR / "publicservices" / "publicservices.json"
 # Werte: None für alle Distributionen, set() für keine oder eine Menge ihrer dct:identifier.
 # Beispiel: "FSVO_D00042": {"FSVO_D00042_1", "FSVO_D00042_3"},
 I14Y_DATASET_DISTRIBUTIONS: dict[str, Optional[set[str]]] = {
-    "FSVO_D00001": None,
-    "FSVO_D00042": None,
+    "FSVO_D00001": set(),
+    "FSVO_D00002": set(),
+    "FSVO_D00003": set(),
+    "FSVO_D00004": set(),
+    "FSVO_D00006": set(),
+    "FSVO_D00007": set(),
+    "FSVO_D00008": set(),
+    "FSVO_D00009": set(),
+    "FSVO_D00011": set(),
+    "FSVO_D00012": set(),
+    "FSVO_D00017": set(),
+    "FSVO_D00018": set(),
+    "FSVO_D00019": set(),
+    "FSVO_D00020": set(),
+    "FSVO_D00022": set(),
+    "FSVO_D00023": set(),
+    "FSVO_D00028": set(),
+    "FSVO_D00029": set(),
+    "FSVO_D00030": set(),
+    "FSVO_D00031": set(),
+    "FSVO_D00033": set(),
+    "FSVO_D00035": set(),
+    "FSVO_D00036": set(),
+    "FSVO_D00037": set(),
+    "FSVO_D00038": set(),
+    "FSVO_D00040": set(),
+    "FSVO_D00042": set(),
+    "FSVO_D00043": set(),
+    "FSVO_D00046": set(),
+    "FSVO_D00048": set(),
 }
+# Studiendaten werden über einen eigenen harvester direkt vom studydata-repository
+# an i14y übermittelt. Daher werden sie hier nicht berücksichtigt.
 
 ###########################################
 # I14Y API configuration
