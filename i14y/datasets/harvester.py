@@ -25,7 +25,7 @@ if __name__ == "__main__":
     cutoff = datetime.datetime.now(utc_plus_1) - datetime.timedelta(days=31)
     rows = [
         row for row in catalog
-        if row.get('dct:identifier') in config.I14Y_DATASET_IDENTIFIERS
+        if row.get('dct:identifier') in config.I14Y_DATASET_DISTRIBUTIONS
     ]
 
     created_datasets = []
@@ -41,6 +41,7 @@ if __name__ == "__main__":
     try:
         for row in rows:
             identifier = row['dct:identifier']
+            distribution_identifiers = config.I14Y_DATASET_DISTRIBUTIONS[identifier]
             dates = [
                 datetime.datetime.fromisoformat(timestamp)
                 for field in ('dct:issued', 'dct:modified')
@@ -49,13 +50,13 @@ if __name__ == "__main__":
             print(f"Prüfe {identifier}: erstellt={row.get('dct:issued')}, geändert={row.get('dct:modified')}")
 
             target = client.find('datasets', 'datasetIdentifier', identifier)
-            if target is not None and dates and max(dates) <= cutoff:
+            if target is not None and distribution_identifiers is None and dates and max(dates) <= cutoff:
                 publish_and_register_i14y(client, target['id'], target)
                 unchanged_datasets.append(identifier)
                 print(f"Bereits auf I14Y vorhanden und unverändert: {identifier} (I14Y-ID: {target['id']})")
                 continue
 
-            payload = get_field_mapping(row)
+            payload = get_field_mapping(row, distribution_identifiers=distribution_identifiers)
             if target is None:
                 client.request('POST', 'datasets', json=payload)
                 created_datasets.append(identifier)

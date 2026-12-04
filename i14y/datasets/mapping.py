@@ -46,7 +46,7 @@ def localized_text(values):
             and isinstance(text, str) and text.strip()}
 
 
-def get_field_mapping(dataset):
+def get_field_mapping(dataset, *, distribution_identifiers=None):
     """Map a processed FSVO catalogue record to an I14Y dataset payload."""
     rights = dataset['dct:accessRights'].strip()
     access_codes = {'OPEN': 'PUBLIC', 'SENSITIVE': 'NON_PUBLIC'}
@@ -113,13 +113,16 @@ def get_field_mapping(dataset):
         data['temporalCoverage'] = [coverage]
 
     for distribution in dataset.get('dcat:distribution') or []:
+        identifier = distribution.get('dct:identifier')
+        if distribution_identifiers is not None and identifier not in distribution_identifiers:
+            continue
         if access_url := distribution.get('dcat:accessURL'):
             item = {
                 'accessUrl': {'uri': access_url},
                 'title': localized_text(distribution.get('dct:title') or {}) or title,
                 'description': localized_text(distribution.get('dct:description') or {}) or description,
             }
-            if identifier := distribution.get('dct:identifier'):
+            if identifier:
                 item['identifier'] = identifier
             if 'temporalCoverage' in data:
                 item['coverage'] = [coverage.copy()]

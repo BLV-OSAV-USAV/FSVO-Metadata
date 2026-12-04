@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+from typing import Optional
 
 ###########################################
 #Harvesting FILE 
@@ -9,10 +10,12 @@ DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 HARVEST_DATA_PATH = DATA_DIR / "processed" / "datasets.json"
 PUBLIC_SERVICES_DATA_PATH = DATA_DIR / "publicservices" / "publicservices.json"
 
-# Nur diese dct:identifier für I14Y berücksichtigen. Eine leere Liste übermittelt nichts.
-I14Y_DATASET_IDENTIFIERS: set[str] = {
-     "FSVO_D00001",
-     "FSVO_D00042"
+# Schlüssel: dct:identifier der Datensätze. Ein leeres Dictionary übermittelt nichts.
+# Werte: None für alle Distributionen, set() für keine oder eine Menge ihrer dct:identifier.
+# Beispiel: "FSVO_D00042": {"FSVO_D00042_1", "FSVO_D00042_3"},
+I14Y_DATASET_DISTRIBUTIONS: dict[str, Optional[set[str]]] = {
+    "FSVO_D00001": None,
+    "FSVO_D00042": None,
 }
 
 ###########################################
