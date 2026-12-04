@@ -1,10 +1,11 @@
-GitHub Actions run 45624813749 (attempt 1)
+GitHub Actions run 47297603060 (attempt 1)
 
 Harvest abgeschlossen
-Katalog: 1 von 49 Datensätzen für I14Y ausgewählt; Stichtag: 2026-10-25T14:33:43.188559+01:00
-Auf I14Y geladen: 0
+Katalog: 2 von 49 Datensätzen für I14Y ausgewählt; Stichtag: 2026-11-03T09:27:01.109490+01:00
+Auf I14Y geladen: 1
 
-Auf I14Y erstellt (0):
+Auf I14Y erstellt (1):
+- FSVO_D00042
 
 Auf I14Y aktualisiert (0):
 
