@@ -389,7 +389,6 @@
                 "dcatap:availability": "AVAILABLE",
                 "dct:format": "CSV",
                 "dct:modified": "2026-12-10",
-                "dcat:downloadURL": "https://opendata.swiss/de/dataset/antibiotikaeinsatz-in-der-veterinarmedizin",
                 "dct:title": {
                     "de": "Antibiotikaeinsatz in der Veterinärmedizin",
                     "fr": "Utilisation d'antibiotiques en médecine vétérinaire",
@@ -420,7 +419,7 @@
             "'dct:modified' is a required property",
             "'dct:modified' is a required property"
         ],
-        "quality": 1475.090909090909
+        "quality": 1464.909090909091
     },
     {
         "rdf:type": "dcat:Dataset",
