@@ -4432,8 +4432,8 @@
             "it": "Survalyzer"
         },
         "dct:description": {
-            "de": "Alle Kurse werden durch die Teilnehmenden im Survalyzer Tool evaluiert. ",
-            "fr": "Tous les cours sont évalués par les participants dans l'outil Survalyzer. "
+            "de": "Survalyzer ist eine Online-Plattform zur Erstellung, Durchführung und Auswertung von Umfragen. Im BLV wird das Tool zur Evaluation von Kursen eingesetzt. Die Teilnehmenden erfassen ihr Feedback zu den besuchten Aus- und Weiterbildungen direkt in Survalyzer, wodurch die Ergebnisse systematisch ausgewertet und für die Qualitätsentwicklung genutzt werden können.",
+            "fr": "Survalyzer est une plateforme en ligne destinée à la création, à la réalisation et à l’analyse de questionnaires. À l'OSAV, cet outil est utilisé pour l’évaluation des cours. Les participantes et participants y saisissent directement leur retour d’expérience sur les formations suivies, ce qui permet une analyse systématique des résultats et leur utilisation dans le cadre du développement et de l’amélioration continue de la qualité des offres de formation."
         },
         "dct:accessRights": "RESTRICTED ",
         "dct:publisher": "BLV-OSAV-USAV-FSVO",
@@ -4477,6 +4477,6 @@
             "'unstructuredData ' is not one of ['', 'primaryThematicData', 'secondaryThematicData', 'referenceData', 'masterData', 'unstructuredData']",
             "'FALSE' is not of type 'boolean'"
         ],
-        "quality": 256.42857142857144
+        "quality": 356.2857142857143
     }
 ]
