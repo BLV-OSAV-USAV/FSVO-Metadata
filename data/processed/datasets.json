@@ -152,6 +152,87 @@
     },
     {
         "rdf:type": "dcat:Dataset",
+        "dct:identifier": "FSVO_D00010",
+        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
+        "dct:title": {
+            "fr": "menuCH Kids",
+            "de": "menuCH Kids",
+            "en": "menuCH Kids",
+            "it": "menuCH Kids"
+        },
+        "dct:description": {
+            "fr": "Die vorliegende Datensammlung stellt erstmals umfassende und repräsentative Informationen zur Ernährungssituation von Kindern und Jugendlichen im Alter von sechs bis siebzehn Jahren in der Schweiz bereit. Erfasst wurden unter anderem Daten zum Lebensmittelverzehr, zu Mahlzeitenstrukturen, zur Energie- und Nährstoffzufuhr sowie zum Bewegungsverhalten, zur Körpergrösse, zum Körpergewicht und zu weiteren gesundheitsrelevanten Parametern. Die Erhebung erfolgte im Rahmen der nationalen Ernährungserhebung menuCH-Kids unter Anwendung standardisierter Methoden und qualitätsgesicherter Datenaufbereitung. Ziel dieser Datensammlung ist die Generierung evidenzbasierter Erkenntnisse zum Ernährungsverhalten junger Menschen in der Schweiz. Die erhobenen Daten dienen als Grundlage für die Entwicklung wissenschaftlich fundierter Ernährungsempfehlungen, für präventivmedizinische Interventionen sowie für gesundheits- und bildungspolitische Strategien. Darüber hinaus ermöglicht die Datensammlung die frühzeitige Identifikation von Risikogruppen, die Analyse von Unterschieden hinsichtlich Alter, geografischer Herkunft und sozioökonomischem Status sowie die Ableitung gezielter Massnahmen zur Förderung einer ausgewogenen Ernährung im Kindes- und Jugendalter.",
+            "de": "Die vorliegende Datensammlung stellt erstmals umfassende und repräsentative Informationen zur Ernährungssituation von Kindern und Jugendlichen im Alter von sechs bis siebzehn Jahren in der Schweiz bereit. Erfasst wurden unter anderem Daten zum Lebensmittelverzehr, zu Mahlzeitenstrukturen, zur Energie- und Nährstoffzufuhr sowie zum Bewegungsverhalten, zur Körpergrösse, zum Körpergewicht und zu weiteren gesundheitsrelevanten Parametern. Die Erhebung erfolgte im Rahmen der nationalen Ernährungserhebung menuCH-Kids unter Anwendung standardisierter Methoden und qualitätsgesicherter Datenaufbereitung. Ziel dieser Datensammlung ist die Generierung evidenzbasierter Erkenntnisse zum Ernährungsverhalten junger Menschen in der Schweiz. Die erhobenen Daten dienen als Grundlage für die Entwicklung wissenschaftlich fundierter Ernährungsempfehlungen, für präventivmedizinische Interventionen sowie für gesundheits- und bildungspolitische Strategien. Darüber hinaus ermöglicht die Datensammlung die frühzeitige Identifikation von Risikogruppen, die Analyse von Unterschieden hinsichtlich Alter, geografischer Herkunft und sozioökonomischem Status sowie die Ableitung gezielter Massnahmen zur Förderung einer ausgewogenen Ernährung im Kindes- und Jugendalter."
+        },
+        "dct:accessRights": "PUBLIC",
+        "dct:publisher": "BLV-OSAV-USAV-FSVO",
+        "dcat:contactPoint": {
+            "schema:name": "BLV, LME, Ernährung",
+            "schema:email": "ernaehrung@blv.admin.ch"
+        },
+        "dct:issued": "2023-01-01",
+        "dcatap:availability": "STABLE",
+        "dcat:keyword": [
+            "Lebensmittel",
+            "Ernährung",
+            "Kinder",
+            "Jugendliche"
+        ],
+        "dct:accrualPeriodicity": "IRREGULAR",
+        "dct:modified": "2025-09-10",
+        "adms:status": "published",
+        "bv:classification": "none",
+        "bv:personalData": "none",
+        "bv:typeOfData": "primaryThematicData",
+        "bv:archivalValue": "TRUE",
+        "dcat:theme": [
+            "health"
+        ],
+        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/lebensmittel-und-ernaehrung/forschung/gesundheitliche-risiken/ernaehrungsrisiken/menuch-kids.html",
+        "dct:spatial": "YES",
+        "bv:itSystem": "FSVO Data Repository",
+        "dcat:distribution": [
+            {
+                "dct:identifier": "FSVO_D00010_1",
+                "dcat:accessURL": "https://opendata.swiss/de/dataset/menuch-kids-fragebogen",
+                "adms:status": "published",
+                "dcatap:availability": "AVAILABLE",
+                "dct:format": "CSV",
+                "dct:modified": "2026-12-10",
+                "dct:title": {
+                    "de": "menuCH-Kids: Fragebogen",
+                    "fr": "menuCH-Kids: Questionnaire",
+                    "it": "menuCH-Kids: Questionario",
+                    "en": "menuCH-Kids: Questionnaire"
+                },
+                "dct:description": {
+                    "de": "Mit «menuCH-Kids» wurde erstmals eine nationale Erhebung der Ernährung von Kindern und Jugendlichen in der Schweiz durchgeführt. Die erhobenen Daten vermitteln ein umfassendes Bild ihrer Ernährungsgewohnheiten, ihres Lebensstils und ihrer gesundheitlichen Situation. Insgesamt 1’852 zufällig ausgewählte Mädchen (51%) und Jungen (49%) im Alter von 6 bis 17 Jahren nahmen an der Studie teil. Die Daten wurden in 6 Studienzentren, verteilt auf die drei wichtigsten Sprachregionen der Schweiz, erhoben – Bellinzona, Bern, Lausanne, Luzern, St. Gallen und Zürich. Die Daten wurden mittels 24-Stunden-Ernährungsbefragungen (je zwei pro Person), Fragebögen zu Lebensstil und Essgewohnheiten, körperlichen Messungen sowie Blut- und Urinproben erhoben. Um die Schweizer Bevölkerung der 6 bis 17 Jährigen zu repräsentieren, wurden die erhobenen Daten statistisch gewichtet. Das heisst, die Resultate repräsentieren die Schweizer Bevölkerung von 6-17 Jahren.",
+                    "fr": "Avec «menuCH-Kids», une enquête nationale sur l’alimentation des enfants et des adolescents en Suisse a été réalisée pour la première fois. Les données recueillies offrent une image complète de leurs habitudes alimentaires, de leur mode de vie et de leur état de santé. Au total, 1’852 participants filles (51%) et garçons (49%) âgés de 6 à 17 ans, sélectionnés au hasard, ont participé à l’étude. Les données ont été recueillies dans six centres d’étude répartis dans les trois principales régions linguistiques de la Suisse : Bellinzone, Berne, Lausanne, Lucerne, Saint-Gall et Zurich. Les données ont été recueillies au moyen de deux interviews alimentaires, appelées « rappels de 24 heures », ainsi qu’un questionnaire sur le mode de vie et les habitudes alimentaires, des mesures physiques, et des échantillons de sang et d’urine. Afin de représenter la population suisse âgée de 6 à 17 ans, les données recueillies ont été pondérées statistiquement. Cela signifie que les résultats représentent la population suisse de 6 à 17 ans.",
+                    "it": "Con «menuCH-Kids» è stato condotto per la prima volta un sondaggio nazionale sull’alimentazione dei bambini e degli adolescenti in Svizzera. I dati raccolti forniscono un quadro completo delle loro abitudini alimentari, del loro stile di vita e delle loro condizioni di salute. In totale, hanno partecipato allo studio 1.852 ragazze (51%) e ragazzi (49%) di età compresa tra i 6 e i 17 anni, selezionati in modo casuale. I dati sono stati raccolti in sei centri di studio distribuiti nelle tre principali regioni linguistiche della Svizzera: Bellinzona, Berna, Losanna, Lucerna, San Gallo e Zurigo. I dati sono stati raccolti tramite due protocolli di richiamo su 24 ore, un questionario sullo stile di vita e sulle abitudini alimentari, misurazioni corporee e campioni di sangue e urina. Per rappresentare la popolazione svizzera di età compresa tra 6 e 17 anni, i dati raccolti sono stati ponderati statisticamente. Ciò significa che i risultati rappresentano la popolazione svizzera dai 6 ai 17 anni.",
+                    "en": "With “menuCH-Kids”, a national survey on the nutrition of children and adolescents in Switzerland was conducted for the first time. The collected data provide a comprehensive picture of their eating habits, lifestyle, and health status. A total of 1,852 randomly selected girls (51%) and boys (49%) aged 6 to 17 participated in the study. Data were collected in six study centres located across the three main language regions of Switzerland – Bellinzona, Bern, Lausanne, Lucerne, St. Gallen, and Zurich. Data were collected using 24-hour dietary recalls (two per person), questionnaires on lifestyle and eating habits, physical measurements, and blood and urine samples. To represent the Swiss population aged 6 to 17, the collected data were statistically weighted. This means that the results are representative of the Swiss population aged 6 to 17 years."
+                },
+                "dct:license": "terms_by"
+            }
+        ],
+        "bv:opendata_swiss": {
+            "bv:mustBePublished": "TRUE"
+        },
+        "bv:i14y": {
+            "bv:mustBePublished": "TRUE"
+        },
+        "productType": "dataset",
+        "businessDataOwner": null,
+        "schemaViolations": 4,
+        "schemaViolationMessages": [
+            "'IRREGULAR' is not one of ['', 'OTHER', 'HOURLY', 'UNKNOWN', 'QUARTERLY', 'NEVER', 'MONTHLY', 'ANNUAL', 'DAILY', 'AS_NEEDED', 'WEEKLY', 'IRREG', 'CONT']",
+            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
+            "None of [{'prov:agent': 'p-7711752', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-2708753', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "'TRUE' is not of type 'boolean'"
+        ],
+        "quality": 1796.4
+    },
+    {
+        "rdf:type": "dcat:Dataset",
         "dct:identifier": "FSVO_D00042",
         "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/Medicine.jpg",
         "dct:title": {
@@ -3358,67 +3439,6 @@
             "'dct:modified' is a required property"
         ],
         "quality": 878.6
-    },
-    {
-        "rdf:type": "dcat:Dataset",
-        "dct:identifier": "FSVO_D00010",
-        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
-        "dct:title": {
-            "fr": "menuCH Kids",
-            "de": "menuCH Kids",
-            "en": "menuCH Kids",
-            "it": "menuCH Kids"
-        },
-        "dct:description": {
-            "fr": "Die vorliegende Datensammlung stellt erstmals umfassende und repräsentative Informationen zur Ernährungssituation von Kindern und Jugendlichen im Alter von sechs bis siebzehn Jahren in der Schweiz bereit. Erfasst wurden unter anderem Daten zum Lebensmittelverzehr, zu Mahlzeitenstrukturen, zur Energie- und Nährstoffzufuhr sowie zum Bewegungsverhalten, zur Körpergrösse, zum Körpergewicht und zu weiteren gesundheitsrelevanten Parametern. Die Erhebung erfolgte im Rahmen der nationalen Ernährungserhebung menuCH-Kids unter Anwendung standardisierter Methoden und qualitätsgesicherter Datenaufbereitung. Ziel dieser Datensammlung ist die Generierung evidenzbasierter Erkenntnisse zum Ernährungsverhalten junger Menschen in der Schweiz. Die erhobenen Daten dienen als Grundlage für die Entwicklung wissenschaftlich fundierter Ernährungsempfehlungen, für präventivmedizinische Interventionen sowie für gesundheits- und bildungspolitische Strategien. Darüber hinaus ermöglicht die Datensammlung die frühzeitige Identifikation von Risikogruppen, die Analyse von Unterschieden hinsichtlich Alter, geografischer Herkunft und sozioökonomischem Status sowie die Ableitung gezielter Massnahmen zur Förderung einer ausgewogenen Ernährung im Kindes- und Jugendalter.",
-            "de": "Die vorliegende Datensammlung stellt erstmals umfassende und repräsentative Informationen zur Ernährungssituation von Kindern und Jugendlichen im Alter von sechs bis siebzehn Jahren in der Schweiz bereit. Erfasst wurden unter anderem Daten zum Lebensmittelverzehr, zu Mahlzeitenstrukturen, zur Energie- und Nährstoffzufuhr sowie zum Bewegungsverhalten, zur Körpergrösse, zum Körpergewicht und zu weiteren gesundheitsrelevanten Parametern. Die Erhebung erfolgte im Rahmen der nationalen Ernährungserhebung menuCH-Kids unter Anwendung standardisierter Methoden und qualitätsgesicherter Datenaufbereitung. Ziel dieser Datensammlung ist die Generierung evidenzbasierter Erkenntnisse zum Ernährungsverhalten junger Menschen in der Schweiz. Die erhobenen Daten dienen als Grundlage für die Entwicklung wissenschaftlich fundierter Ernährungsempfehlungen, für präventivmedizinische Interventionen sowie für gesundheits- und bildungspolitische Strategien. Darüber hinaus ermöglicht die Datensammlung die frühzeitige Identifikation von Risikogruppen, die Analyse von Unterschieden hinsichtlich Alter, geografischer Herkunft und sozioökonomischem Status sowie die Ableitung gezielter Massnahmen zur Förderung einer ausgewogenen Ernährung im Kindes- und Jugendalter."
-        },
-        "dct:accessRights": "PUBLIC",
-        "dct:publisher": "BLV-OSAV-USAV-FSVO",
-        "dcat:contactPoint": {
-            "schema:email": "ernaehrung@blv.admin.ch",
-            "schema:name": "BLV, LME, Ernährung"
-        },
-        "dct:issued": "2023-01-01",
-        "dcatap:availability": "STABLE",
-        "dcat:keyword": [
-            "Lebensmittel",
-            "Ernährung",
-            "Kinder",
-            "Jugendliche"
-        ],
-        "dct:accrualPeriodicity": "IRREGULAR",
-        "dct:modified": "2025-09-10",
-        "adms:status": "published",
-        "bv:classification": "none",
-        "bv:personalData": "none",
-        "bv:typeOfData": "primaryThematicData",
-        "bv:archivalValue": "TRUE",
-        "bv:opendata_swiss": {
-            "bv:mustBePublished": "TRUE"
-        },
-        "bv:i14y": {
-            "bv:mustBePublished": "TRUE"
-        },
-        "dcat:theme": [
-            "health"
-        ],
-        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/lebensmittel-und-ernaehrung/forschung/gesundheitliche-risiken/ernaehrungsrisiken/menuch-kids.html",
-        "dct:spatial": "YES",
-        "dct:temporal": {},
-        "dcatap:applicableLegislation": [
-            ""
-        ],
-        "bv:itSystem": "FSVO Data Repository",
-        "businessDataOwner": null,
-        "schemaViolations": 4,
-        "schemaViolationMessages": [
-            "'IRREGULAR' is not one of ['', 'OTHER', 'HOURLY', 'UNKNOWN', 'QUARTERLY', 'NEVER', 'MONTHLY', 'ANNUAL', 'DAILY', 'AS_NEEDED', 'WEEKLY', 'IRREG', 'CONT']",
-            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-7711752', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-2708753', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
-            "'TRUE' is not of type 'boolean'"
-        ],
-        "quality": 860.4
     },
     {
         "rdf:type": "dcat:Dataset",
