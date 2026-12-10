@@ -2,8 +2,8 @@ name: I14Y datasets PROD
 
 on:
 # uncomment the two lines to start automatic harvesting
-  schedule:
-    - cron: '0 3 * * 1' # Automatisches Ausführen jeden Montag um 03:00
+  #schedule:
+  #  - cron: '0 3 * * 1' # Automatisches Ausführen jeden Montag um 03:00
   workflow_dispatch:  # Allows manual triggering
 
 permissions:
