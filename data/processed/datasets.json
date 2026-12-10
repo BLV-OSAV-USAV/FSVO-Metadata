@@ -3291,6 +3291,76 @@
     },
     {
         "rdf:type": "dcat:Dataset",
+        "dct:identifier": "FSVO_D00037",
+        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANDChicken.jpg",
+        "dct:title": {
+            "de": "Bewilligung Ausbildung (SKN und FBA)",
+            "fr": "Autorisation de formation (AC et FSIFP)",
+            "it": "Bewilligung Ausbildung (SKN und FBA)",
+            "en": "Bewilligung Ausbildung (SKN und FBA)"
+        },
+        "dct:description": {
+            "de": "Die Datensammlung «Bewilligung Ausbildung (SKN und FBA)» umfasst alle vom BLV anerkannten Organisationen, die Ausbildungen zum Sachkundenachweis (SKN) oder zur fachspezifischen berufsunabhängigen Ausbildung (FBA) anbieten. Diese Ausbildungen vermitteln Kenntnisse über die tiergerechte Haltung sowie praktische Fähigkeiten für einen schonenden und verantwortungsvollen Umgang mit Tieren. Die Daten werden im Rahmen der Aufgaben des Fachbereichs Tierschutz erhoben und gepflegt. Enthalten sind Informationen zu den Ausbildungsorganisationen, den Ausbildungstypen sowie zum jeweiligen Bewilligungsstatus. Die Datensammlung schafft Transparenz über die anerkannten Ausbildungen und ermöglicht einen aktuellen Überblick über das Ausbildungsangebot.\n\nDiese Daten ermöglichen eine transparente Übersicht über anerkannte Ausbildungen.",
+            "fr": "La collection de données « Autorisation de formation (attestation de compétences et formation spécifique indépendante d’une formation professionnelle) » comprend l’ensemble des organisations reconnues par l’OSAV qui proposent des formations conduisant à l’attestation de compétences (AC) ou à la formation spécifique indépendante d’une formation professionnelle (FSIFP). Ces formations transmettent des connaissances relatives à la détention respectueuse des animaux ainsi que des compétences pratiques favorisant une manipulation soigneuse et responsable des animaux. Les données sont collectées et mises à jour dans le cadre des activités du domaine Protection des animaux. Elles contiennent notamment des informations sur les organismes de formation, les types de formation et le statut des autorisations. Cette collection de données garantit la transparence des formations reconnues et fournit une vue d’ensemble actualisée de l’offre de formation."
+        },
+        "dct:accessRights": "RESTRICTED",
+        "dct:publisher": "BLV-OSAV-USAV-FSVO",
+        "dcat:contactPoint": {
+            "schema:name": "BLV, TGTS, Tierschutz",
+            "schema:email": "infotgts@blv.admin.ch"
+        },
+        "dct:issued": "2025-01-01",
+        "dcatap:availability": "STABLE",
+        "dcat:keyword": [
+            "Ausbildung",
+            "SKN",
+            "FBA"
+        ],
+        "dct:accrualPeriodicity": "AS_NEEDED",
+        "dct:modified": "2025-12-02",
+        "adms:status": "published",
+        "bv:classification": "none",
+        "bv:personalData": "none",
+        "bv:typeOfData": "primaryThematicData",
+        "bv:archivalValue": "TRUE",
+        "dcat:theme": [
+            "education",
+            "agriculture",
+            "health"
+        ],
+        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierschutz/aus--und-weiterbildung.html",
+        "dct:spatial": "YES",
+        "bv:itSystem": "ASAN",
+        "dcat:distribution": [
+            {
+                "dct:identifier": "FSVO_D00037_1",
+                "dcat:accessURL": "https://www.alvph.blv.admin.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWsLmZEKx4hIow_6OsQ7qq4",
+                "adms:status": "published",
+                "dct:format": "SAP BO",
+                "dct:title": {
+                    "de": "5001_Bewilligungen/Authorisations",
+                    "fr": "5001_Bewilligungen/Authorisations"
+                },
+                "dct:description": {
+                    "de": "Liste aller Bewilligungen die in ASAN erfasst sind. Um die SKN Bewilligungen zu erhalten, müssen die entsprechenden Filter gesetzt werden.",
+                    "fr": "Liste aller Bewilligungen die in ASAN erfasst sind. Um die SKN Bewilligungen zu erhalten, müssen die entsprechenden Filter gesetzt werden."
+                },
+                "schema:comment": "Puplikationsort in ALVPH:  /3 Shared/BLV - KAV/ASAN"
+            }
+        ],
+        "productType": "dataset",
+        "businessDataOwner": null,
+        "schemaViolations": 4,
+        "schemaViolationMessages": [
+            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
+            "None of [{'prov:agent': 'p-1521097', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1Y6QDXMPY', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "'TRUE' is not of type 'boolean'",
+            "'dct:modified' is a required property"
+        ],
+        "quality": 878.6
+    },
+    {
+        "rdf:type": "dcat:Dataset",
         "dct:identifier": "FSVO_D00010",
         "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
         "dct:title": {
@@ -3718,75 +3788,6 @@
             "'TRUE' is not of type 'boolean'"
         ],
         "quality": 757.2
-    },
-    {
-        "rdf:type": "dcat:Dataset",
-        "dct:identifier": "FSVO_D00037",
-        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANDChicken.jpg",
-        "dct:title": {
-            "fr": "Bewilligung Ausbildung (SKN und FBA)",
-            "de": "Bewilligung Ausbildung (SKN und FBA)",
-            "en": "Bewilligung Ausbildung (SKN und FBA)",
-            "it": "Bewilligung Ausbildung (SKN und FBA)"
-        },
-        "dct:description": {
-            "fr": "La collecte de données « Autorisation de formation (SKN et FBA) » comprend toutes les organisations FBA et SKN reconnues. Ces formations transmettent des connaissances sur la détention conforme aux besoins des animaux ainsi que des compétences pratiques  pour le traitement respectueux des animaux. Les données sont collectées dans le cadre des activités du domaine spécialisé Protection des animaux . Elles comprennent des informations sur l'organisation de formation, le type de formation et le statut d'autorisation.\n\nCes données offrent une vue d'ensemble transparente des formations reconnues.",
-            "de": "Die Datensammlung «Bewilligung Ausbildung (SKN und FBA)» beinhaltet sämtliche anerkannte FBA- und SKN-Organisationen. Diese Ausbildungen vermitteln Kenntnisse der tiergerechten Haltung sowie praktische  Fähigkeiten zum schonenden Umgang mit Tieren. Die Daten werden im Rahmen der Tätigkeiten des Fachsbereiches Tierschutz  erfasst. Enthalten sind Informationen zu Ausbildungsorganisation, Asubildungstyp und Bewilligungsstatus.\n\nDiese Daten ermöglichen eine transparente Übersicht über anerkannte Ausbildungen."
-        },
-        "dct:accessRights": "RESTRICTED",
-        "dct:publisher": "BLV-OSAV-USAV-FSVO",
-        "dcat:contactPoint": {
-            "schema:name": "BLV, TGTS, Tierschutz",
-            "schema:email": "infotgts@blv.admin.ch"
-        },
-        "dct:issued": "2025-01-01",
-        "dcatap:availability": "STABLE",
-        "dcat:keyword": [
-            "Ausbildung",
-            "SKN",
-            "FBA"
-        ],
-        "dct:accrualPeriodicity": "AS_NEEDED",
-        "dct:modified": "2025-12-02",
-        "adms:status": "published",
-        "bv:classification": "none",
-        "bv:personalData": "none",
-        "bv:typeOfData": "primaryThematicData",
-        "bv:archivalValue": "TRUE",
-        "dcat:theme": [
-            "education",
-            "agriculture",
-            "health"
-        ],
-        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierschutz/aus--und-weiterbildung.html",
-        "dct:spatial": "YES",
-        "bv:itSystem": "ASAN",
-        "dcat:distribution": [
-            {
-                "dct:identifier": "FSVO_D00037_1",
-                "dcat:accessURL": "https://www.alvph.blv.admin.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWsLmZEKx4hIow_6OsQ7qq4",
-                "adms:status": "published",
-                "dct:format": "SAP BO",
-                "dct:title": {
-                    "de": "5001_Bewilligungen/Authorisations",
-                    "fr": "5001_Bewilligungen/Authorisations"
-                },
-                "dct:description": {
-                    "de": "Liste aller Bewilligungen die in ASAN erfasst sind. Um die SKN Bewilligungen zu erhalten, müssen die entsprechenden Filter gesetzt werden.",
-                    "fr": "Liste aller Bewilligungen die in ASAN erfasst sind. Um die SKN Bewilligungen zu erhalten, müssen die entsprechenden Filter gesetzt werden."
-                },
-                "schema:comment": "Puplikationsort in ALVPH:  /3 Shared/BLV - KAV/ASAN"
-            }
-        ],
-        "businessDataOwner": null,
-        "schemaViolations": 4,
-        "schemaViolationMessages": [
-            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-1521097', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1Y6QDXMPY', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
-            "'TRUE' is not of type 'boolean'",
-            "'dct:modified' is a required property"
-        ],
-        "quality": 732.6
     },
     {
         "rdf:type": "dcat:Dataset",
