@@ -1,6 +1,144 @@
 [
     {
         "rdf:type": "dcat:Dataset",
+        "dct:identifier": "FSVO_D00044",
+        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/StillLifeWithMouse.jpg",
+        "dct:title": {
+            "fr": "Tierversuchsdaten",
+            "de": "Tierversuchsdaten",
+            "en": "Tierversuchsdaten",
+            "it": "Tierversuchsdaten"
+        },
+        "dct:description": {
+            "fr": "La collecte de données « Expérimentation animale » comprend tous les documents administratifs et toutes les informations relatifs à l'expérimentation animale en Suisse. Elle contient notamment les demandes d'autorisation, les autorisations accordées, les rapports en cours et terminés ainsi que les notifications prescrites par la loi. Outre l'expérimentation animale proprement dite, elle comprend également les autorisations relatives à la détention d'animaux de laboratoire ainsi qu'à l'élevage et à l'utilisation de lignées d'animaux de laboratoire génétiquement modifiés.\n\nLes données servent à la surveillance juridique, au contrôle de l'exécution et à l'évaluation statistique dans le domaine de l'expérimentation animale. Elles permettent une évaluation complète des aspects liés à la protection des animaux dans les projets de recherche ainsi que du respect des prescriptions légales conformément à la législation sur la protection des animaux.\n\nElles constituent en outre une base importante pour l'établissement de rapports nationaux, l'assurance qualité dans l'exécution et le développement de stratégies visant à réduire, affiner et remplacer les expériences sur les animaux (principe des 3R). Les données doivent être archivées aux Archives fédérales.",
+            "de": "Die Datensammlung «Tierversuche» umfasst sämtliche administrativen Unterlagen und Informationen zu Tierversuchen in der Schweiz. Sie beinhaltet insbesondere Bewilligungsgesuche, erteilte Bewilligungen, laufende und abgeschlossene Berichte sowie gesetzlich vorgeschriebene Meldungen. Neben Tierversuchen selbst sind auch Bewilligungen zur Haltung von Versuchstieren sowie zur Zucht und Verwendung genetisch modifizierter Versuchstierlinien enthalten.\n\nDie Daten dienen der rechtlichen Überwachung, der Vollzugskontrolle und der statistischen Auswertung im Bereich Tierversuche. Sie ermöglichen eine umfassende Beurteilung der tierschutzrelevanten Aspekte von Forschungsprojekten sowie der Einhaltung der gesetzlichen Vorgaben gemäss Tierschutzgesetzgebung.\n\nZudem bilden sie eine wichtige Grundlage für die nationale Berichterstattung, die Qualitätssicherung im Vollzug und die Weiterentwicklung von Strategien zur Reduktion, Verfeinerung und zum Ersatz von Tierversuchen (3R-Prinzip). Daten müssen im Bundesarchiv archiviert werden."
+        },
+        "dct:accessRights": "RESTRICTED",
+        "dct:publisher": "BLV-OSAV-USAV-FSVO",
+        "dcat:contactPoint": {
+            "schema:name": "BLV, TGTS, Tierschutz",
+            "schema:email": "oberaufsicht-tv@blv.admin.ch"
+        },
+        "dct:issued": "2025-01-01",
+        "dcatap:availability": "STABLE",
+        "dcat:keyword": [
+            "Tierversuche",
+            "Tierversuchsstatistik",
+            "Versuchstiere",
+            "Versuchstierhaltung",
+            "Tierversuchsbewilligung",
+            "Belastungskategorien",
+            "Berichte",
+            "Versuchsdokumentation",
+            "Tiermodelle",
+            "Forschungsprojekte"
+        ],
+        "dct:accrualPeriodicity": "CONT",
+        "dct:modified": "2025-11-05",
+        "adms:status": "published",
+        "bv:classification": "internal",
+        "bv:personalData": "sensitivePersonalData",
+        "bv:typeOfData": "primaryThematicData",
+        "bv:archivalValue": "TRUE",
+        "dcat:theme": [
+            "research",
+            "national-economy",
+            "industry",
+            "administration",
+            "health"
+        ],
+        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierversuche/forschende.html",
+        "dct:spatial": "YES",
+        "dcatap:applicableLegislation": [
+            "Tierschutzgesetz (TSchG SR 455) – Art. 3 c",
+            "Art. 17",
+            "Art. 18, Art. 20, Art. 20a, Tierschutzverordnung (TSchV SR 455.1) – Art. 139–152. Tierversuchsverordnung (TVV SR 455.163). Verordnung über das Informationssystem Animex-ch (SR 455.61)"
+        ],
+        "bv:itSystem": "animex-ch",
+        "dcat:distribution": [
+            {
+                "dct:identifier": "FSVO_D00044_1",
+                "dcat:accessURL": "https://opendata.swiss/de/dataset/tierversuche-abgeschlossene-versuche",
+                "adms:status": "published",
+                "dcatap:availability": "AVAILABLE",
+                "dct:format": "CSV",
+                "dct:modified": "2026-12-10",
+                "dct:title": {
+                    "de": "Tierversuche: Abgeschlossene Versuche",
+                    "fr": "Expérimentation animale: Expériences terminées",
+                    "it": "Sperimentazione animale: Esperimenti conclusi",
+                    "en": "Animal experimentation: Completed experiments"
+                },
+                "dct:description": {
+                    "de": "Gemäss Artikel 20a des Tierschutzgesetzes umfasst die Statistik abgeschlossener Versuche sämtliche Tiereinsätze über die gesamte Dauer eines bewilligten Projekts. Werden Tiere mehrfach verwendet, so werden alle Einsätze statistisch erfasst.",
+                    "fr": "Conformément à l’article 20a de la loi sur la protection des animaux, la statistique des expériences terminées inclut tous les recours aux animaux sur toute la durée d’un projet autorisé. Si des animaux sont utilisés plusieurs fois, toutes les utilisations sont comptabilisées dans les statistiques.",
+                    "it": "Conformemente all’articolo 20a della legge sulla protezione degli animali, le statistiche degli esperimenti conclusi comprendono tutti gli impieghi degli animali per l’intera durata di un progetto autorizzato. Se gli animali vengono utilizzati più volte, tutti gli impieghi sono registrati nelle statistiche.",
+                    "en": "According to Article 20a of the Animal Welfare Act, the statistics on completed experiments include all animal uses over the entire duration of a licensed project. If animals are used multiple times, each use is recorded in the statistics."
+                },
+                "dct:license": "terms_by"
+            },
+            {
+                "dct:identifier": "FSVO_D00044_2",
+                "dcat:accessURL": "https://opendata.swiss/de/dataset/tierversuche-versuchstierhaltungen",
+                "adms:status": "published",
+                "dcatap:availability": "AVAILABLE",
+                "dct:format": "CSV",
+                "dct:modified": "2026-12-10",
+                "dct:title": {
+                    "de": "Tierversuche: Versuchstierhaltungen",
+                    "fr": "Expérimentation animale: Élevages d'animaux de laboratoire",
+                    "it": "Sperimentazione animale: Allevamenti di animali da laboratorio",
+                    "en": "Animal experimentation: Laboratory animal facilities"
+                },
+                "dct:description": {
+                    "de": "Seit 2014 werden auch Tiere erfasst, die in Versuchstierhaltungen gezüchtet oder für Versuchszwecke importiert werden. Versuchstierhaltungen benötigen eine kantonale Bewilligung. Für die Zucht gentechnisch veränderter Versuchstiere ist eine zusätzliche Bewilligung erforderlich.",
+                    "fr": "Depuis 2014, les animaux élevés dans des animaleries ou importés à des fins expérimentales sont également recensés. Les animaleries nécessitent une licence cantonale. L’élevage d’animaux de laboratoire génétiquement modifiés requiert une licence supplémentaire.",
+                    "it": "Dal 2014 vengono registrati anche gli animali allevati negli stabulari o importati a fini sperimentali. Gli stabulari necessitano di una licenza cantonale. Per l’allevamento di animali da laboratorio geneticamente modificati è necessaria una licenza supplementare.",
+                    "en": "Since 2014, animals bred in animal facilities or imported for experimental purposes have also been recorded. Animal facilities require a cantonal license. The breeding of genetically modified laboratory animals requires an additional license."
+                },
+                "dct:license": "terms_by"
+            },
+            {
+                "dct:identifier": "FSVO_D00044_3",
+                "dcat:accessURL": "https://opendata.swiss/de/dataset/tierversuche-bewilligungen",
+                "adms:status": "published",
+                "dcatap:availability": "AVAILABLE",
+                "dct:format": "CSV",
+                "dct:modified": "2026-12-10",
+                "dct:title": {
+                    "de": "Tierversuche: Bewilligungen",
+                    "fr": "Expérimentation animale: Autorisations",
+                    "it": "Sperimentazione animale: Autorizzazioni",
+                    "en": "Animal experimentation: Licences"
+                },
+                "dct:description": {
+                    "de": "Tierversuche in der Schweiz benötigen eine Bewilligung der kantonalen Behörden. Als Tierversuch gilt jede Massnahme an lebenden Tieren, die etwa der Überprüfung wissenschaftlicher Annahmen, der Gewinnung von Proben für wissenschaftliche Zwecke, der Entwicklung von Stoffen oder der Aus- und Weiterbildung dient. Eine Bewilligung wird nur erteilt, wenn nach Prüfung durch eine unabhängige Tierversuchskommission die Belastung der Tiere auf das unerlässliche Mass beschränkt ist und eine Güterabwägung den Versuch rechtfertigt. Versuche müssen von qualifizierten Fachpersonen geleitet, schriftlich dokumentiert und in Einrichtungen mit geeigneter Infrastruktur durchgeführt werden.",
+                    "fr": "En Suisse, l’expérimentation animale requiert une autorisation des autorités cantonales. Est considérée comme une expérimentation animale toute mesure pratiquée sur des animaux vivants visant, par exemple, à vérifier des hypothèses scientifiques, à prélever des échantillons à des fins scientifiques, à développer des substances ou à assurer la formation et le perfectionnement. Une autorisation n’est accordée qu’après examen par une commission indépendante de l’expérimentation animale, si la contrainte imposée aux animaux est limitée au strict minimum et si une pesée des intérêts justifie l’expérimentation. Les expérimentations doivent être dirigées par des spécialistes qualifiés, documentées par écrit et réalisées dans des établissements disposant d’une infrastructure appropriée.",
+                    "it": "In Svizzera, la sperimentazione animale richiede un’autorizzazione delle autorità cantonali. È considerata sperimentazione animale qualsiasi misura applicata ad animali vivi volta, ad esempio, a verificare ipotesi scientifiche, a prelevare campioni a fini scientifici, a sviluppare sostanze o a garantire la formazione e il perfezionamento. L’autorizzazione è concessa solo dopo l’esame da parte di una commissione indipendente per la sperimentazione animale, se il carico sugli animali è limitato allo stretto necessario e se una ponderazione degli interessi giustifica la sperimentazione. Le sperimentazioni devono essere condotte da specialisti qualificati, documentate per iscritto ed eseguite in strutture con un’infrastruttura adeguata.",
+                    "en": "In Switzerland, animal experimentation requires an authorisation from the cantonal authorities. Animal experimentation is defined as any measure carried out on living animals for purposes such as verifying scientific hypotheses, obtaining samples for scientific purposes, developing substances, or providing education and training. An authorisation (license) is granted only after review by an independent animal experimentation commission, if the burden on the animals is restricted to the indispensable minimum and a weighing of interests justifies the experiment. Experiments must be conducted under the direction of qualified professionals, documented in writing, and carried out in facilities with appropriate infrastructure."
+                },
+                "dct:license": "terms_by"
+            }
+        ],
+        "bv:opendata_swiss": {
+            "bv:mustBePublished": "FALSE"
+        },
+        "bv:i14y": {
+            "bv:mustBePublished": "TRUE"
+        },
+        "productType": "dataset",
+        "businessDataOwner": null,
+        "schemaViolations": 4,
+        "schemaViolationMessages": [
+            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
+            "None of [{'prov:agent': 'p-9097640', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1YZJ3753C', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "'TRUE' is not of type 'boolean'",
+            "'research' is not one of ['', 'work', 'construction', 'population', 'education', 'energy', 'finances', 'geography', 'legislation', 'health', 'trade', 'industry', 'crime', 'culture', 'agriculture', 'mobility', 'public-order', 'politics', 'prices', 'territory', 'social-security', 'statistical-basis', 'tourism', 'administration', 'national-economy']"
+        ],
+        "quality": 2479.8
+    },
+    {
+        "rdf:type": "dcat:Dataset",
         "dct:identifier": "FSVO_D00046",
         "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
         "dct:title": {
@@ -3452,79 +3590,6 @@
             "'TRUE' is not of type 'boolean'"
         ],
         "quality": 973.0
-    },
-    {
-        "rdf:type": "dcat:Dataset",
-        "dct:identifier": "FSVO_D00044",
-        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/StillLifeWithMouse.jpg",
-        "dct:title": {
-            "fr": "Tierversuchsdaten",
-            "de": "Tierversuchsdaten",
-            "en": "Tierversuchsdaten",
-            "it": "Tierversuchsdaten"
-        },
-        "dct:description": {
-            "fr": "La collecte de données « Expérimentation animale » comprend tous les documents administratifs et toutes les informations relatifs à l'expérimentation animale en Suisse. Elle contient notamment les demandes d'autorisation, les autorisations accordées, les rapports en cours et terminés ainsi que les notifications prescrites par la loi. Outre l'expérimentation animale proprement dite, elle comprend également les autorisations relatives à la détention d'animaux de laboratoire ainsi qu'à l'élevage et à l'utilisation de lignées d'animaux de laboratoire génétiquement modifiés.\n\nLes données servent à la surveillance juridique, au contrôle de l'exécution et à l'évaluation statistique dans le domaine de l'expérimentation animale. Elles permettent une évaluation complète des aspects liés à la protection des animaux dans les projets de recherche ainsi que du respect des prescriptions légales conformément à la législation sur la protection des animaux.\n\nElles constituent en outre une base importante pour l'établissement de rapports nationaux, l'assurance qualité dans l'exécution et le développement de stratégies visant à réduire, affiner et remplacer les expériences sur les animaux (principe des 3R). Les données doivent être archivées aux Archives fédérales.",
-            "de": "Die Datensammlung «Tierversuche» umfasst sämtliche administrativen Unterlagen und Informationen zu Tierversuchen in der Schweiz. Sie beinhaltet insbesondere Bewilligungsgesuche, erteilte Bewilligungen, laufende und abgeschlossene Berichte sowie gesetzlich vorgeschriebene Meldungen. Neben Tierversuchen selbst sind auch Bewilligungen zur Haltung von Versuchstieren sowie zur Zucht und Verwendung genetisch modifizierter Versuchstierlinien enthalten.\n\nDie Daten dienen der rechtlichen Überwachung, der Vollzugskontrolle und der statistischen Auswertung im Bereich Tierversuche. Sie ermöglichen eine umfassende Beurteilung der tierschutzrelevanten Aspekte von Forschungsprojekten sowie der Einhaltung der gesetzlichen Vorgaben gemäss Tierschutzgesetzgebung.\n\nZudem bilden sie eine wichtige Grundlage für die nationale Berichterstattung, die Qualitätssicherung im Vollzug und die Weiterentwicklung von Strategien zur Reduktion, Verfeinerung und zum Ersatz von Tierversuchen (3R-Prinzip). Daten müssen im Bundesarchiv archiviert werden."
-        },
-        "dct:accessRights": "RESTRICTED",
-        "dct:publisher": "BLV-OSAV-USAV-FSVO",
-        "dcat:contactPoint": {
-            "schema:email": "oberaufsicht-tv@blv.admin.ch",
-            "schema:name": "BLV, TGTS, Tierschutz"
-        },
-        "dct:issued": "2025-01-01",
-        "dcatap:availability": "STABLE",
-        "dcat:keyword": [
-            "Tierversuche",
-            "Tierversuchsstatistik",
-            "Versuchstiere",
-            "Versuchstierhaltung",
-            "Tierversuchsbewilligung",
-            "Belastungskategorien",
-            "Berichte",
-            "Versuchsdokumentation",
-            "Tiermodelle",
-            "Forschungsprojekte"
-        ],
-        "dct:accrualPeriodicity": "CONT",
-        "dct:modified": "2025-11-05",
-        "adms:status": "published",
-        "bv:classification": "internal",
-        "bv:personalData": "sensitivePersonalData",
-        "bv:typeOfData": "primaryThematicData",
-        "bv:archivalValue": "TRUE",
-        "bv:opendata_swiss": {
-            "bv:mustBePublished": "FALSE"
-        },
-        "bv:i14y": {
-            "bv:mustBePublished": "TRUE"
-        },
-        "dcat:theme": [
-            "research",
-            "national-economy",
-            "industry",
-            "administration",
-            "health"
-        ],
-        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierversuche/forschende.html",
-        "dct:spatial": "YES",
-        "dct:temporal": {},
-        "dcatap:applicableLegislation": [
-            "Tierschutzgesetz (TSchG SR 455) – Art. 3 c",
-            "Art. 17",
-            "Art. 18, Art. 20, Art. 20a, Tierschutzverordnung (TSchV SR 455.1) – Art. 139–152. Tierversuchsverordnung (TVV SR 455.163). Verordnung über das Informationssystem Animex-ch (SR 455.61)"
-        ],
-        "bv:itSystem": "animex-ch",
-        "businessDataOwner": null,
-        "schemaViolations": 4,
-        "schemaViolationMessages": [
-            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-9097640', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1YZJ3753C', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
-            "'TRUE' is not of type 'boolean'",
-            "'research' is not one of ['', 'work', 'construction', 'population', 'education', 'energy', 'finances', 'geography', 'legislation', 'health', 'trade', 'industry', 'crime', 'culture', 'agriculture', 'mobility', 'public-order', 'politics', 'prices', 'territory', 'social-security', 'statistical-basis', 'tourism', 'administration', 'national-economy']"
-        ],
-        "quality": 930.0
     },
     {
         "rdf:type": "dcat:Dataset",
