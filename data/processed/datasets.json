@@ -152,6 +152,102 @@
     },
     {
         "rdf:type": "dcat:Dataset",
+        "dct:identifier": "FSVO_D00019",
+        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANdCattle.jpg",
+        "dct:title": {
+            "fr": "Moderhinkestatus",
+            "de": "Moderhinkestatus",
+            "en": "Moderhinkestatus",
+            "it": "Moderhinkestatus"
+        },
+        "dct:description": {
+            "fr": "Cette collecte de données contient des informations complètes sur le piétin-écorchure, une maladie très contagieuse et douloureuse qui touche les onglons des moutons et dont souffre environ un quart des moutons en Suisse. La banque de données sur le trafic des animaux (BDTA) répertorie le statut de chaque élevage de moutons enregistré en matière de piétin-écorchure. Celui-ci est déterminé à partir des données d'exécution des autorités – telles que les interdictions prononcées – et des résultats des diagnostics de laboratoire. Les données sont traitées de manière structurée dans le système de Business Intelligence (BI OAV) et mises à jour en permanence.\n\nLa base de données sert à surveiller, combattre et endiguer à long terme le piétin-écorchure. Elle permet aux autorités, aux éleveurs et aux vétérinaires de planifier et de mettre en œuvre des mesures ciblées. Elle facilite en outre la traçabilité des mouvements d'animaux en cas d'épidémie et accroît la transparence vis-à-vis des partenaires commerciaux. L'affichage uniforme du statut favorise le contrôle des épidémies et contribue de manière significative à la santé animale en Suisse.",
+            "de": "Diese Datensammlung beinhaltet umfassende Informationen zur Moderhinke, einer sehr ansteckenden und schmerzhaften Klauenkrankheit bei Schafen, von der rund ein Viertel der Schafe in der Schweiz betroffen ist. In der Tierverkehrsdatenbank (TVD) wird für jede registrierte Schafhaltung ein Moderhinke-Status geführt. Dieser ergibt sich aus behördlichen Vollzugsdaten – wie zum Beispiel verhängten Sperren – sowie aus diagnostischen Laborergebnissen. Die Daten werden im Business Intelligence-System (BI BLV) strukturiert verarbeitet und laufend aktualisiert.\n\nDie Datensammlung dient der Überwachung, Bekämpfung und langfristigen Eindämmung der Moderhinke. Sie ermöglicht es Behörden, Tierhaltende und Tierärztinnen, gezielte Massnahmen zu planen und umzusetzen. Zudem unterstützt sie die Nachvollziehbarkeit von Tierbewegungen im Seuchenfall und erhöht die Transparenz gegenüber Handelspartnern. Die einheitliche Statusanzeige fördert die Seuchenkontrolle und leistet einen wesentlichen Beitrag zur Tiergesundheit in der Schweiz."
+        },
+        "dct:accessRights": "RESTRICTED",
+        "dct:publisher": "BLV-OSAV-USAV-FSVO",
+        "dcat:contactPoint": {
+            "schema:name": "BLV, TGTS, Tiergesundheit",
+            "schema:email": "moderhinke@blv.admin.ch"
+        },
+        "dct:issued": "2025-01-01",
+        "dcatap:availability": "STABLE",
+        "dcat:keyword": [
+            "Schaf",
+            "Schafe",
+            "Schafhaltung",
+            "Schafherden",
+            "Moderhinke",
+            "Klauenkrankheit",
+            "bakterielle Erkrankung",
+            "Untersuchungsperiode",
+            "zu bekämpfende Tierseuche",
+            "nationales Bekämpfungsprogramm",
+            "Dichelobacter nodosus"
+        ],
+        "dct:accrualPeriodicity": "CONT",
+        "dct:modified": "2025-11-05",
+        "adms:status": "published",
+        "bv:classification": "none",
+        "bv:personalData": "personalData",
+        "bv:typeOfData": "primaryThematicData",
+        "bv:archivalValue": "FALSE",
+        "dcat:theme": [
+            "agriculture",
+            "national-economy",
+            "health"
+        ],
+        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierseuchen/bekaempfung/projekt-moderhinke.html",
+        "dct:spatial": "YES",
+        "dct:temporal": {
+            "dcat:start_date": "2024-10-01"
+        },
+        "dcatap:applicableLegislation": [
+            "Tierseuchenverordnung (TSV",
+            "SR 916.401), Artikel 228–229i"
+        ],
+        "bv:itSystem": "BI BLW",
+        "dcat:distribution": [
+            {
+                "dct:identifier": "FSVO_D00019_1",
+                "dcat:accessURL": "https://opendata.swiss/de/dataset/schweizweite-bekampfung-der-moderhinke-bei-schafen",
+                "adms:status": "published",
+                "dcatap:availability": "AVAILABLE",
+                "dct:format": "CSV",
+                "dct:modified": "2026-12-10",
+                "dct:title": {
+                    "de": "Schweizweite Bekämpfung der Moderhinke bei Schafen",
+                    "fr": "Lutte à l’échelle nationale contre le piétin chez les moutons",
+                    "it": "Lotta nazionale contro la zoppina negli ovini",
+                    "en": "National eradication of foot-rot in sheep"
+                },
+                "dct:description": {
+                    "de": "Am 1. Oktober 2024 begann die schweizweite Bekämpfung der Moderhinke. Diese ansteckende und schmerzhafte Krankheit befällt vor allem Schafe. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) hat in Zusammenarbeit mit den kantonalen Veterinärdiensten und den wichtigsten Akteuren der Branche die verschiedenen Schritte des Bekämpfungsprogramms erarbeitet. Mit dieser strategischen Initiative soll die Zahl der von Moderhinke betroffenen Betriebe in maximal fünf Jahren auf unter ein Prozent gesenkt werden. Dies ermöglicht, das Wohlbefinden der Schafe zu verbessern und die Schafhalterinnen und Schafhalter zu unterstützen. In den kommenden fünf Jahren werden daher zwischen dem 1. Oktober und dem 31. März alle Schafhaltungen untersucht. Die bereitgestellten Daten enthalten die Ergebnisse dieser Untersuchungsperioden.",
+                    "fr": "Le 1er octobre 2024 la lutte à l’échelle nationale contre le piétin a commencé. Cette maladie contagieuse et douloureuse affecte les troupeaux ovins. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), en collaboration avec les services vétérinaires cantonaux et les acteurs importants de la branche, a élaboré les différentes étapes du programme de lutte. Cette initiative stratégique vise à faire baisser le nombre d’exploitations touchées à moins de 1 %sur cinq ans au maximum. Elle permettra ainsi d’améliorer le bien-être des moutons et de soutenir les éleveurs suisses. Pendand les cinq ans à venir, durant la période allant du 1er octobre au 31 mars, toutes les exploitations ovines seront contrôlées. Les données fournies contiennent les résultats de ces périodes d'étude.",
+                    "it": "L'influenza aviaire (IA) est une maladie virale très contagieuse et aiguë qui touche principalement les espèces aviaires telles que les poulets et les dindes. Les oiseaux sauvages sont considérés comme le réservoir naturel de l'agent pathogène, raison pour laquelle ils jouent un rôle central dans la propagation. Les oiseaux aquatiques et les rapaces en particulier peuvent non seulement être porteurs, mais aussi tomber malades et mourir. Afin de protéger les troupeaux d'animaux d'élevage, les oiseaux sauvages trouvés morts ou malades sont soumis à des tests de dépistage de l'IA. Les données mises à disposition ici contiennent les résultats de ces analyses depuis janvier 2018 et contribuent à mieux surveiller la propagation de la maladie et à soutenir les mesures préventives.",
+                    "en": "The nationwide control programme for foot-rot began in Switzerland on 1 October 2024. This contagious and painful disease primarily affects sheep. The Federal Food Safety and Veterinary Office (FSVO), in collaboration with the cantonal veterinary services and the key stakeholders of the sector, developed the various stages of the control programme. The objective of this strategic initiative is to reduce the proportion of sheep farms affected by footrot to less than one percent within a maximum of five years. This will help improve sheep welfare and support sheep farmers.\nFor this reason, all sheep holdings in Switzerland will be inspected annually between 1 October and 31 March over the next five years. The data provided contain the results of these inspection periods."
+                },
+                "dct:license": "terms_by"
+            }
+        ],
+        "bv:opendata_swiss": {
+            "bv:mustBePublished": "FALSE"
+        },
+        "bv:i14y": {
+            "bv:mustBePublished": "TRUE"
+        },
+        "productType": "dataset",
+        "businessDataOwner": null,
+        "schemaViolations": 3,
+        "schemaViolationMessages": [
+            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
+            "None of [{'prov:agent': 'p-9089108', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1YWHK15J4', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "'FALSE' is not of type 'boolean'"
+        ],
+        "quality": 2150.0
+    },
+    {
+        "rdf:type": "dcat:Dataset",
         "dct:identifier": "FSVO_D00010",
         "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
         "dct:title": {
@@ -1350,79 +1446,6 @@
             "'TRUE' is not of type 'boolean'"
         ],
         "quality": 1104.0
-    },
-    {
-        "rdf:type": "dcat:Dataset",
-        "dct:identifier": "FSVO_D00019",
-        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANdCattle.jpg",
-        "dct:title": {
-            "fr": "Moderhinkestatus",
-            "de": "Moderhinkestatus",
-            "en": "Moderhinkestatus",
-            "it": "Moderhinkestatus"
-        },
-        "dct:description": {
-            "fr": "Cette collecte de données contient des informations complètes sur le piétin-écorchure, une maladie très contagieuse et douloureuse qui touche les onglons des moutons et dont souffre environ un quart des moutons en Suisse. La banque de données sur le trafic des animaux (BDTA) répertorie le statut de chaque élevage de moutons enregistré en matière de piétin-écorchure. Celui-ci est déterminé à partir des données d'exécution des autorités – telles que les interdictions prononcées – et des résultats des diagnostics de laboratoire. Les données sont traitées de manière structurée dans le système de Business Intelligence (BI OAV) et mises à jour en permanence.\n\nLa base de données sert à surveiller, combattre et endiguer à long terme le piétin-écorchure. Elle permet aux autorités, aux éleveurs et aux vétérinaires de planifier et de mettre en œuvre des mesures ciblées. Elle facilite en outre la traçabilité des mouvements d'animaux en cas d'épidémie et accroît la transparence vis-à-vis des partenaires commerciaux. L'affichage uniforme du statut favorise le contrôle des épidémies et contribue de manière significative à la santé animale en Suisse.",
-            "de": "Diese Datensammlung beinhaltet umfassende Informationen zur Moderhinke, einer sehr ansteckenden und schmerzhaften Klauenkrankheit bei Schafen, von der rund ein Viertel der Schafe in der Schweiz betroffen ist. In der Tierverkehrsdatenbank (TVD) wird für jede registrierte Schafhaltung ein Moderhinke-Status geführt. Dieser ergibt sich aus behördlichen Vollzugsdaten – wie zum Beispiel verhängten Sperren – sowie aus diagnostischen Laborergebnissen. Die Daten werden im Business Intelligence-System (BI BLV) strukturiert verarbeitet und laufend aktualisiert.\n\nDie Datensammlung dient der Überwachung, Bekämpfung und langfristigen Eindämmung der Moderhinke. Sie ermöglicht es Behörden, Tierhaltende und Tierärztinnen, gezielte Massnahmen zu planen und umzusetzen. Zudem unterstützt sie die Nachvollziehbarkeit von Tierbewegungen im Seuchenfall und erhöht die Transparenz gegenüber Handelspartnern. Die einheitliche Statusanzeige fördert die Seuchenkontrolle und leistet einen wesentlichen Beitrag zur Tiergesundheit in der Schweiz."
-        },
-        "dct:accessRights": "RESTRICTED",
-        "dct:publisher": "BLV-OSAV-USAV-FSVO",
-        "dcat:contactPoint": {
-            "schema:email": "moderhinke@blv.admin.ch",
-            "schema:name": "BLV, TGTS, Tiergesundheit"
-        },
-        "dct:issued": "2025-01-01",
-        "dcatap:availability": "STABLE",
-        "dcat:keyword": [
-            "Schaf",
-            "Schafe",
-            "Schafhaltung",
-            "Schafherden",
-            "Moderhinke",
-            "Klauenkrankheit",
-            "bakterielle Erkrankung",
-            "Untersuchungsperiode",
-            "zu bekämpfende Tierseuche",
-            "nationales Bekämpfungsprogramm",
-            "Dichelobacter nodosus"
-        ],
-        "dct:accrualPeriodicity": "CONT",
-        "dct:modified": "2025-11-05",
-        "adms:status": "published",
-        "bv:classification": "none",
-        "bv:personalData": "personalData",
-        "bv:typeOfData": "primaryThematicData",
-        "bv:archivalValue": "FALSE",
-        "bv:opendata_swiss": {
-            "bv:mustBePublished": "FALSE"
-        },
-        "bv:i14y": {
-            "bv:mustBePublished": "TRUE"
-        },
-        "dcat:theme": [
-            "agriculture",
-            "national-economy",
-            "health"
-        ],
-        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierseuchen/bekaempfung/projekt-moderhinke.html",
-        "dct:spatial": "YES",
-        "dct:temporal": {
-            "dcat:start_date": "2024-10-01",
-            "dcat:end_date": null
-        },
-        "dcatap:applicableLegislation": [
-            "Tierseuchenverordnung (TSV",
-            "SR 916.401), Artikel 228–229i"
-        ],
-        "bv:itSystem": "BI BLW",
-        "businessDataOwner": null,
-        "schemaViolations": 3,
-        "schemaViolationMessages": [
-            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-9089108', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1YWHK15J4', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
-            "'FALSE' is not of type 'boolean'"
-        ],
-        "quality": 1101.0
     },
     {
         "rdf:type": "dcat:Dataset",
