@@ -406,6 +406,96 @@
     },
     {
         "rdf:type": "dcat:Dataset",
+        "dct:identifier": "FSVO_D00008",
+        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANDChicken.jpg",
+        "dct:title": {
+            "fr": "Stalleinrichtungen",
+            "de": "Stalleinrichtungen",
+            "en": "Stalleinrichtungen",
+            "it": "Stalleinrichtungen"
+        },
+        "dct:description": {
+            "fr": "La collecte de données « Équipements d'étable » comprend tous les systèmes d'étable et équipements d'étable fabriqués en série, testés et approuvés pour l'élevage de bovins, porcs, moutons, chèvres, volailles et lapins. Les données sont collectées dans le cadre des activités du Centre pour la détention convenable des animaux :  ruminants et porcs ainsi que du Centre pour la détention convenable des animaux : volailles et lapins. Elle contient des informations sur les fabricants, les types de produits, les utilisations prévues, les résultats des tests, le statut d'autorisation et les conditions à remplir pour se conformer aux exigences de la législation sur la protection des animaux. Elle offre une vue d'ensemble transparente des systèmes autorisés, facilite le choix d'équipements conformes et contribue à promouvoir un élevage respectueux des animaux en Suisse.",
+            "de": "Die Datensammlung «Stalleinrichtungen» beinhaltet sämtliche geprüften und bewilligten serienmässig hergestellten Aufstallungssysteme und Stalleinrichtungen für die Haltung von Rindern, Schweinen, Schafen, Ziegen, Geflügel und Kaninchen. Die Daten werden im Rahmen der Tätigkeiten des Zentrums für tiergerechte Haltung:  Wiederkäuern und Schweinen sowie des Zentrums für tiergerechte Haltung: Geflügel und Kaninchen erfasst. Enthalten sind Informationen zu Herstellerfirmen, Produkttypen, Einsatzzwecken, Prüfergebnissen, Bewilligungsstatus und Auflagen zur Einhaltung der Anforderungen gemäss Tierschutzgesetzgebung.\n\nSie ermöglicht eine transparente Übersicht über zugelassene Systeme, erleichtert die Auswahl konformer Einrichtungen und trägt zur Förderung einer tiergerechten Nutztierhaltung in der Schweiz bei."
+        },
+        "dct:accessRights": "PUBLIC",
+        "dct:publisher": "BLV-OSAV-USAV-FSVO",
+        "dcat:contactPoint": {
+            "schema:name": "BLV, TGTS, Tierschutz",
+            "schema:email": "infotgs@blv.admin.ch"
+        },
+        "dct:issued": "2025-01-01",
+        "dcatap:availability": "STABLE",
+        "dcat:keyword": [
+            "Tierhaltung",
+            "Tiergerechtheit",
+            "Stalleinrichtungen",
+            "Aufstallungssysteme",
+            "Widerkäuer",
+            "Schweine",
+            "Geflügel",
+            "Kaninchen"
+        ],
+        "dct:accrualPeriodicity": "AS_NEEDED",
+        "dct:modified": "2025-11-06",
+        "adms:status": "published",
+        "bv:classification": "none",
+        "bv:personalData": "none",
+        "bv:typeOfData": "primaryThematicData",
+        "bv:archivalValue": "TRUE",
+        "dcat:theme": [
+            "agriculture"
+        ],
+        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierschutz/nutztierhaltung/stalleinrichtungen/stallliste.html",
+        "dct:spatial": "NO",
+        "dcatap:applicableLegislation": [
+            "Tierschutzgesetz: Art. 7",
+            "Tierschutzverordnung: Art. 81,82 und 84"
+        ],
+        "bv:itSystem": "ASAN",
+        "dcat:distribution": [
+            {
+                "dct:identifier": "FSVO_D00008_1",
+                "dcat:accessURL": "https://opendata.swiss/de/dataset/stalleinrichtungen-und-aufstallungssysteme",
+                "adms:status": "published",
+                "dcatap:availability": "AVAILABLE",
+                "dct:format": "CSV",
+                "dct:modified": "2026-12-10",
+                "dct:title": {
+                    "de": "Stalleinrichtungen und Aufstallungssysteme",
+                    "fr": "Équipements d’étables et systèmes de stabulation",
+                    "it": "Impianti e i sistemi di stabulazione",
+                    "en": "Housing systems and installations"
+                },
+                "dct:description": {
+                    "de": "Serienmässig hergestellte Stalleinrichtungen und Aufstallungssysteme dürfen in der Schweiz nur angeboten und verkauft werden, wenn sie gemäss Tierschutzgesetz bewilligt sind. Das Zentrum für tiergerechte Haltung von Wiederkäuern und Schweinen (ZTHT) prüft und bewilligt serienmässig hergestellte Aufstallungssysteme und Stalleinrichtungen zum Halten von Rindern, Schweinen, Schafen und Ziegen. Dieselbe Aufgabe übernimmt das Zentrum für tiergerechte Haltung von Geflügel und Kaninchen (ZTHZ) für Kaninchen und Geflügel.",
+                    "fr": "Les équipements d’étables et les systèmes de stabulation fabriqués en série ne peuvent être commercialisés en Suisse que s’ils ont été autorisés conformément à la loi sur la protection des animaux.Le Centre spécialisé dans la détention convenable des ruminants et des porcs (ZTHT) examine et autorise les systèmes de stabulation et les équipements d’étables fabriqués en série pour la détention de bovins, de porcs, de moutons et de chèvres. La même tâche incombe au Centre spécialisé dans la détention convenable de la volaille et des lapins (ZTHZ), mais pour les volailles et les lapins.",
+                    "it": "Gli impianti e i sistemi di stabulazione fabbricati in serie possono essere offerti e venduti in Svizzera soltanto se sono stati autorizzati secondo la legge sulla protezione degli animali. Il Centro per la detenzione adeguata dei ruminanti e dei suini (ZTHT) verifica e autorizza i sistemi e gli impianti di stabulazione fabbricati in serie per la detenzione di bovini, suini, ovini e caprini. Per i conigli e il pollame lo stesso compito è svolto dal Centro per la detenzione adeguata del pollame e dei conigli (ZTHZ).",
+                    "en": "Mass-produced housing systems and installations may be placed on the market and sold in Switzerland only if they are licensed under the Swiss Animal Welfare Act. The Centre for Proper Housing of Ruminants and Pigs (ZTHT) tests and licenses mass-produced housing systems and installations for the keeping of cattle, pigs, sheep and goats. For rabbits and poultry, the same task is assumed by the Centre for Proper Housing of Poultry and Rabbits (ZTHZ)."
+                },
+                "dct:license": "terms_by"
+            }
+        ],
+        "bv:opendata_swiss": {
+            "bv:mustBePublished": "TRUE",
+            "dct:identifier": "stalleinrichtungen@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
+            "dcat:accessURL": "https://opendata.swiss/de/dataset/stalleinrichtungen-und-aufstallungssysteme"
+        },
+        "bv:i14y": {
+            "bv:mustBePublished": "TRUE"
+        },
+        "productType": "dataset",
+        "businessDataOwner": null,
+        "schemaViolations": 3,
+        "schemaViolationMessages": [
+            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
+            "None of [{'prov:agent': 'p-1521097', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-2971195', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "'TRUE' is not of type 'boolean'"
+        ],
+        "quality": 1718.5
+    },
+    {
+        "rdf:type": "dcat:Dataset",
         "dct:identifier": "FSVO_D00038",
         "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
         "dct:title": {
@@ -3341,73 +3431,6 @@
             "'TRUE' is not of type 'boolean'"
         ],
         "quality": 973.0
-    },
-    {
-        "rdf:type": "dcat:Dataset",
-        "dct:identifier": "FSVO_D00008",
-        "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANDChicken.jpg",
-        "dct:title": {
-            "fr": "Stalleinrichtungen",
-            "de": "Stalleinrichtungen",
-            "en": "Stalleinrichtungen",
-            "it": "Stalleinrichtungen"
-        },
-        "dct:description": {
-            "fr": "La collecte de données « Équipements d'étable » comprend tous les systèmes d'étable et équipements d'étable fabriqués en série, testés et approuvés pour l'élevage de bovins, porcs, moutons, chèvres, volailles et lapins. Les données sont collectées dans le cadre des activités du Centre pour la détention convenable des animaux :  ruminants et porcs ainsi que du Centre pour la détention convenable des animaux : volailles et lapins. Elle contient des informations sur les fabricants, les types de produits, les utilisations prévues, les résultats des tests, le statut d'autorisation et les conditions à remplir pour se conformer aux exigences de la législation sur la protection des animaux. Elle offre une vue d'ensemble transparente des systèmes autorisés, facilite le choix d'équipements conformes et contribue à promouvoir un élevage respectueux des animaux en Suisse.",
-            "de": "Die Datensammlung «Stalleinrichtungen» beinhaltet sämtliche geprüften und bewilligten serienmässig hergestellten Aufstallungssysteme und Stalleinrichtungen für die Haltung von Rindern, Schweinen, Schafen, Ziegen, Geflügel und Kaninchen. Die Daten werden im Rahmen der Tätigkeiten des Zentrums für tiergerechte Haltung:  Wiederkäuern und Schweinen sowie des Zentrums für tiergerechte Haltung: Geflügel und Kaninchen erfasst. Enthalten sind Informationen zu Herstellerfirmen, Produkttypen, Einsatzzwecken, Prüfergebnissen, Bewilligungsstatus und Auflagen zur Einhaltung der Anforderungen gemäss Tierschutzgesetzgebung.\n\nSie ermöglicht eine transparente Übersicht über zugelassene Systeme, erleichtert die Auswahl konformer Einrichtungen und trägt zur Förderung einer tiergerechten Nutztierhaltung in der Schweiz bei."
-        },
-        "dct:accessRights": "PUBLIC",
-        "dct:publisher": "BLV-OSAV-USAV-FSVO",
-        "dcat:contactPoint": {
-            "schema:email": "infotgs@blv.admin.ch",
-            "schema:name": "BLV, TGTS, Tierschutz"
-        },
-        "dct:issued": "2025-01-01",
-        "dcatap:availability": "STABLE",
-        "dcat:keyword": [
-            "Tierhaltung",
-            "Tiergerechtheit",
-            "Stalleinrichtungen",
-            "Aufstallungssysteme",
-            "Widerkäuer",
-            "Schweine",
-            "Geflügel",
-            "Kaninchen"
-        ],
-        "dct:accrualPeriodicity": "AS_NEEDED",
-        "dct:modified": "2025-11-06",
-        "adms:status": "published",
-        "bv:classification": "none",
-        "bv:personalData": "none",
-        "bv:typeOfData": "primaryThematicData",
-        "bv:archivalValue": "TRUE",
-        "bv:opendata_swiss": {
-            "bv:mustBePublished": "TRUE",
-            "dct:identifier": "stalleinrichtungen@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
-            "dcat:accessURL": "https://opendata.swiss/de/dataset/stalleinrichtungen-und-aufstallungssysteme"
-        },
-        "bv:i14y": {
-            "bv:mustBePublished": "TRUE"
-        },
-        "dcat:theme": [
-            "agriculture"
-        ],
-        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierschutz/nutztierhaltung/stalleinrichtungen/stallliste.html",
-        "dct:spatial": "NO",
-        "dct:temporal": {},
-        "dcatap:applicableLegislation": [
-            "Tierschutzgesetz: Art. 7",
-            "Tierschutzverordnung: Art. 81,82 und 84"
-        ],
-        "bv:itSystem": "ASAN",
-        "businessDataOwner": null,
-        "schemaViolations": 3,
-        "schemaViolationMessages": [
-            "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-1521097', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-2971195', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
-            "'TRUE' is not of type 'boolean'"
-        ],
-        "quality": 967.75
     },
     {
         "rdf:type": "dcat:Dataset",
