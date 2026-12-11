@@ -1,97 +1,97 @@
 {
-  "dct:identifier": "FSVO_D00030",
-  "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/StillLifeWithMouse.jpg",
-  "dct:title": {
-    "fr": "Tierversuchsstatistik",
-    "de": "Tierversuchsstatistik",
-    "en": "Tierversuchsstatistik",
-    "it": "Tierversuchsstatistik"
-  },
-  "dct:description": {
-    "fr": "Base de données pour les statistiques publiques sur l'expérimentation animale - « gel des données » annuel ; données historiques ; les données doivent être archivées aux Archives fédérales.",
-    "de": "Datengrundlage für die öffentliche Tierversuchsstatistik - jährlicher 'Data-Freeze'; Historische Daten; Daten müssen im Bundesarchiv archiviert werden."
-  },
-  "dct:accessRights": "RESTRICTED",
-  "dct:publisher": "BLV-OSAV-USAV-FSVO",
-  "dcat:contactPoint": {
-    "schema:name": "BLV, TGTS, Tierschutz",
-    "schema:email": "oberaufsicht-tv@blv.admin.ch"
-  },
-  "dct:issued": "2025-01-01",
-  "dcatap:availability": "STABLE",
-  "dcat:keyword": [
-    "Tierversuche",
-    "Tierversuchsstatistik",
-    "Versuchstiere",
-    "Versuchstierhaltung",
-    "Belastungskategorien",
-    "Berichte",
-    "Versuchsdokumentation",
-    "Tiermodelle",
-    "Forschungsprojekte"
-  ],
-  "dct:accrualPeriodicity": "ANNUAL",
-  "dct:modified": "2025-11-05",
-  "prov:qualifiedAttribution": [
-    {
-      "prov:agent": "p-9097640",
-      "dcat:hadRole": "dataOwner"
+    "dct:identifier": "FSVO_D00030",
+    "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/StillLifeWithMouse.jpg",
+    "dct:title": {
+        "fr": "Tierversuchsstatistik",
+        "de": "Tierversuchsstatistik",
+        "en": "Tierversuchsstatistik",
+        "it": "Tierversuchsstatistik"
     },
-    {
-      "prov:agent": "p-1YZJ3753C",
-      "dcat:hadRole": "dataSteward"
-    }
-  ],
-  "adms:status": "published",
-  "bv:classification": "none",
-  "bv:personalData": "none",
-  "bv:typeOfData": "primaryThematicData",
-  "bv:archivalValue": "FALSE",
-  "dcat:theme": [
-    "research",
-    "national-economy",
-    "industry",
-    "administration",
-    "health"
-  ],
-  "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierversuche/forschende.html",
-  "dct:spatial": "NO",
-  "dcatap:applicableLegislation": [
-    "Tierschutzgesetz (TSchG SR 455) – Art. 3 c",
-    "Art. 17",
-    "Art. 18, Art. 20, Art. 20a, Tierschutzverordnung (TSchV SR 455.1) – Art. 139–152. Tierversuchsverordnung (TVV SR 455.163). Verordnung über das Informationssystem Animex-ch (SR 455.61)"
-  ],
-  "bv:itSystem": "BI BLV",
-  "dcat:distribution": [
-    {
-      "dct:identifier": "FSVO_D00030_1",
-      "dcat:accessURL": "https://opendata.swiss/de/dataset/tierversuche-tierversuchsstatistik",
-      "adms:status": "published",
-      "dcatap:availability": "AVAILABLE",
-      "dct:format": "CSV",
-      "dct:modified": "2026-12-10",
-      "dct:title": {
-        "de": "Tierversuche: Tierversuchsstatistik",
-        "fr": "Expérimentation animale: Statistique sur l’expérimentation animale",
-        "it": "Sperimentazione animale: Statistica sulla sperimentazione animale",
-        "en": "Animal experimentation: Statistics"
-      },
-      "dct:description": {
-        "de": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist gemäss Artikel 36 des Tierschutzgesetzes verpflichtet, jährlich eine Statistik zu Tierversuchen in der Schweiz zu veröffentlichen. Die Statistik basiert auf den Jahresberichten der Forschenden und richtet sich nach den Vorgaben des Tierschutzgesetzes sowie des Europäischen Übereinkommens zum Schutz der für wissenschaftliche Zwecke verwendeten Wirbeltiere.",
-        "fr": "L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est, conformément à l’article 36 de la loi sur la protection des animaux tenu de publier chaque année une statistique sur l’expérimentation animale en Suisse Cette statistique repose sur les rapports annuels des chercheurs et se conforme aux prescriptions de la loi sur la protection des animaux ainsi qu’à la Convention européenne sur la protection des vertébrés utilisés à des fins expérimentales ou à d’autres fins scientifiques.",
-        "it": "L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è, conformemente all’articolo 36 della legge sulla protezione degli animali è tenuto a pubblicare ogni anno una statistica sulla sperimentazione animale in Svizzera Questa statistica si basa sui rapporti annuali dei ricercatori e si conforma alle disposizioni della legge sulla protezione degli animali nonché alla Convenzione europea per la protezione dei vertebrati utilizzati a fini scientifici.",
-        "en": "The Federal Food Safety and Veterinary Office (FSVO) according to Article 36 of the Animal Welfare Act is required to publish annual statistics on animal experimentation in Switzerland These statistics are based on the annual reports of researchers and comply with the provisions of the Animal Welfare Act as well as the European Convention for the Protection of Vertebrate Animals used for Experimental and other Scientific Purposes."
-      },
-      "dct:license": "terms_by"
-    }
-  ],
-  "bv:opendata_swiss": {
-    "bv:mustBePublished": "TRUE",
-    "dct:identifier": "tierversuchsstatistik@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
-    "dcat:accessURL": "Tierversuche: Tierversuchsstatistik | opendata.swiss"
-  },
-  "bv:i14y": {
-    "bv:mustBePublished": "TRUE"
-  },
-  "productType": "dataset"
+    "dct:description": {
+        "fr": "Base de données pour les statistiques publiques sur l'expérimentation animale - « gel des données » annuel ; données historiques ; les données doivent être archivées aux Archives fédérales.",
+        "de": "Datengrundlage für die öffentliche Tierversuchsstatistik - jährlicher 'Data-Freeze'; Historische Daten; Daten müssen im Bundesarchiv archiviert werden."
+    },
+    "dct:accessRights": "RESTRICTED",
+    "dct:publisher": "BLV-OSAV-USAV-FSVO",
+    "dcat:contactPoint": {
+        "schema:name": "BLV, TGTS, Tierschutz",
+        "schema:email": "oberaufsicht-tv@blv.admin.ch"
+    },
+    "dct:issued": "2025-01-01",
+    "dcatap:availability": "STABLE",
+    "dcat:keyword": [
+        "Tierversuche",
+        "Tierversuchsstatistik",
+        "Versuchstiere",
+        "Versuchstierhaltung",
+        "Belastungskategorien",
+        "Berichte",
+        "Versuchsdokumentation",
+        "Tiermodelle",
+        "Forschungsprojekte"
+    ],
+    "dct:accrualPeriodicity": "ANNUAL",
+    "dct:modified": "2025-11-05",
+    "prov:qualifiedAttribution": [
+        {
+            "prov:agent": "p-9097640",
+            "dcat:hadRole": "dataOwner"
+        },
+        {
+            "prov:agent": "p-1YZJ3753C",
+            "dcat:hadRole": "dataSteward"
+        }
+    ],
+    "adms:status": "published",
+    "bv:classification": "none",
+    "bv:personalData": "none",
+    "bv:typeOfData": "primaryThematicData",
+    "bv:archivalValue": "FALSE",
+    "dcat:theme": [
+        "research",
+        "national-economy",
+        "industry",
+        "administration",
+        "health"
+    ],
+    "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierversuche/forschende.html",
+    "dct:spatial": "NO",
+    "dcatap:applicableLegislation": [
+        "Tierschutzgesetz (TSchG SR 455) – Art. 3 c",
+        "Art. 17",
+        "Art. 18, Art. 20, Art. 20a, Tierschutzverordnung (TSchV SR 455.1) – Art. 139–152. Tierversuchsverordnung (TVV SR 455.163). Verordnung über das Informationssystem Animex-ch (SR 455.61)"
+    ],
+    "bv:itSystem": "BI BLV",
+    "dcat:distribution": [
+        {
+            "dct:identifier": "FSVO_D00030_1",
+            "dcat:accessURL": "https://opendata.swiss/de/dataset/tierversuche-tierversuchsstatistik",
+            "adms:status": "published",
+            "dcatap:availability": "AVAILABLE",
+            "dct:format": "CSV",
+            "dct:modified": "2026-12-10",
+            "dct:title": {
+                "de": "Tierversuche: Tierversuchsstatistik",
+                "fr": "Expérimentation animale: Statistique sur l’expérimentation animale",
+                "it": "Sperimentazione animale: Statistica sulla sperimentazione animale",
+                "en": "Animal experimentation: Statistics"
+            },
+            "dct:description": {
+                "de": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist gemäss Artikel 36 des Tierschutzgesetzes verpflichtet, jährlich eine Statistik zu Tierversuchen in der Schweiz zu veröffentlichen. Die Statistik basiert auf den Jahresberichten der Forschenden und richtet sich nach den Vorgaben des Tierschutzgesetzes sowie des Europäischen Übereinkommens zum Schutz der für wissenschaftliche Zwecke verwendeten Wirbeltiere.",
+                "fr": "L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est, conformément à l’article 36 de la loi sur la protection des animaux tenu de publier chaque année une statistique sur l’expérimentation animale en Suisse Cette statistique repose sur les rapports annuels des chercheurs et se conforme aux prescriptions de la loi sur la protection des animaux ainsi qu’à la Convention européenne sur la protection des vertébrés utilisés à des fins expérimentales ou à d’autres fins scientifiques.",
+                "it": "L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è, conformemente all’articolo 36 della legge sulla protezione degli animali è tenuto a pubblicare ogni anno una statistica sulla sperimentazione animale in Svizzera Questa statistica si basa sui rapporti annuali dei ricercatori e si conforma alle disposizioni della legge sulla protezione degli animali nonché alla Convenzione europea per la protezione dei vertebrati utilizzati a fini scientifici.",
+                "en": "The Federal Food Safety and Veterinary Office (FSVO) according to Article 36 of the Animal Welfare Act is required to publish annual statistics on animal experimentation in Switzerland These statistics are based on the annual reports of researchers and comply with the provisions of the Animal Welfare Act as well as the European Convention for the Protection of Vertebrate Animals used for Experimental and other Scientific Purposes."
+            },
+            "dct:license": "terms_by"
+        }
+    ],
+    "bv:opendata_swiss": {
+        "bv:mustBePublished": "TRUE",
+        "dct:identifier": "tierversuchsstatistik@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
+        "dcat:accessURL": "Tierversuche: Tierversuchsstatistik | opendata.swiss"
+    },
+    "bv:i14y": {
+        "bv:mustBePublished": "TRUE"
+    },
+    "productType": "dataset"
 }
