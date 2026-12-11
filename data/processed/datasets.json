@@ -548,7 +548,8 @@
                     "fr": "Les denrées alimentaires d’origine animale importées depuis des pays tiers sont contrôlées par le Service vétérinaire de frontière à leur arrivée en Suisse. Ces contrôles ont lieu aux aéroports de Genève et de Zurich. Ces données présentent les différentes activités de contrôle et leurs résultats.",
                     "it": "Le derrate alimentari di origine animale provenienti da Paesi terzi devono essere controllate al momento dell’importazione dal Servizio veterinario di confine. I controlli vengono effettuati negli aeroporti di Ginevra e Zurigo. Questi dati mostrano fornisce informazioni sulle varie attività di controllo e sui loro risultati.",
                     "en": "Animal-based food from third countries must be checked by the Border Veterinary Service on import into Switzerland. The checks are carried out at Geneva or Zurich airport. These data provide information on the various checks and their results."
-                }
+                },
+                "dct:license": "terms_by"
             }
         ],
         "bv:opendata_swiss": {
@@ -565,7 +566,7 @@
             "None of [{'prov:agent': 'p-1YFBMPWKZ', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-3611054', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
             "'TRUE' is not of type 'boolean'"
         ],
-        "quality": 1492.75
+        "quality": 1502.5
     },
     {
         "rdf:type": "dcat:Dataset",

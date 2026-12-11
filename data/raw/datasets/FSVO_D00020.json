@@ -1,80 +1,80 @@
 {
-  "dct:identifier": "FSVO_D00020",
-  "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
-  "dct:title": {
-    "de": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen",
-    "fr": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen",
-    "it": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen",
-    "en": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen"
-  },
-  "dct:description": {
-    "fr": "Diese Datensammlung umfasst die Ergebnisse von risikobasierten Probenahmen im Rahmen der jährlichen Schwerpunktprogramme (SPP), die das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) in Zusammenarbeit mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) durchführt. Dabei werden an der Landesgrenze stichprobenartig ausgewählte Waren bei der Einfuhr kontrolliert. Die Proben werden für gezielte Untersuchungen an kantonale Laboratorien übermittelt. Erfasst werden Art, Herkunft und Menge der Waren, die analysierten Parameter sowie die Untersuchungsergebnisse. Die Daten dienen der Früherkennung potenzieller Risiken bei Importwaren, der Überprüfung der Einhaltung lebensmittelrechtlicher Vorgaben und der gezielten Weiterentwicklung der Risikostrategie. Sie ermöglichen eine evidenzbasierte Planung von Kontrollmassnahmen, die Priorisierung von Produktgruppen mit erhöhtem Risiko und die wirksame Zusammenarbeit zwischen Bund, Kantonen und internationalen Partnern.",
-    "de": "Diese Datensammlung umfasst die Ergebnisse von risikobasierten Probenahmen im Rahmen der jährlichen Schwerpunktprogramme (SPP), die das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) in Zusammenarbeit mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) durchführt. Dabei werden an der Landesgrenze stichprobenartig ausgewählte Waren bei der Einfuhr kontrolliert. Die Proben werden für gezielte Untersuchungen an kantonale Laboratorien übermittelt. Erfasst werden Art, Herkunft und Menge der Waren, die analysierten Parameter sowie die Untersuchungsergebnisse. Die Daten dienen der Früherkennung potenzieller Risiken bei Importwaren, der Überprüfung der Einhaltung lebensmittelrechtlicher Vorgaben und der gezielten Weiterentwicklung der Risikostrategie. Sie ermöglichen eine evidenzbasierte Planung von Kontrollmassnahmen, die Priorisierung von Produktgruppen mit erhöhtem Risiko und die wirksame Zusammenarbeit zwischen Bund, Kantonen und internationalen Partnern."
-  },
-  "dct:accessRights": "RESTRICTED",
-  "dct:publisher": "BLV-OSAV-USAV-FSVO",
-  "dcat:contactPoint": {
-    "schema:name": "BLV, LME, Koordination und Überwachung",
-    "schema:email": "lme@blv.admin.ch"
-  },
-  "dct:issued": "2014-01-01",
-  "dcatap:availability": "STABLE",
-  "dcat:keyword": [
-    "Kontrolle",
-    "Lebensmittel",
-    "Laboranalysen",
-    "Grenze",
-    "Zoll",
-    "BAZG"
-  ],
-  "dct:accrualPeriodicity": "ANNUAL",
-  "dct:modified": "2025-09-10",
-  "prov:qualifiedAttribution": [
-    {
-      "prov:agent": "p-1YFBMPWKZ",
-      "dcat:hadRole": "dataOwner"
+    "dct:identifier": "FSVO_D00020",
+    "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
+    "dct:title": {
+        "de": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen",
+        "fr": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen",
+        "it": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen",
+        "en": "Risikobasierte Importkontrollen von Lebensmitteln und Gebrauchsgegenständen"
     },
-    {
-      "prov:agent": "p-3611054",
-      "dcat:hadRole": "dataSteward"
-    }
-  ],
-  "adms:status": "published",
-  "bv:classification": "none",
-  "bv:personalData": "none",
-  "bv:typeOfData": "primaryThematicData",
-  "bv:archivalValue": "TRUE",
-  "dcat:theme": [
-    "health"
-  ],
-  "dct:spatial": "NO",
-  "dcat:distribution": [
-    {
-      "dct:identifier": "FSVO_D00020_1",
-      "dcat:accessURL": "https://opendata.swiss/de/dataset/kontrollen-bei-der-einfuhr-von-tierischen-lebensmitteln-aus-drittstaaten",
-      "adms:status": "published",
-      "dct:format": "CSV",
-      "dct:modified": "2026-12-10",
-      "dct:title": {
-        "de": "Kontrollen bei der Einfuhr von tierischen Lebensmitteln aus Drittstaaten",
-        "fr": "Contrôles des importations de denrées alimentaires d’origine animale en provenance de pays tiers",
-        "it": "Controlli all’importazione di derrate alimentari di origine animale provenienti da paesi terzi",
-        "en": "Import controls for animal-based foods from third countries"
-      },
-      "dct:description": {
-        "de": "Lebensmittel tierischer Herkunft aus Drittstaaten müssen bei der Einfuhr in die Schweiz durch den grenztierärztlichen Dienst kontrolliert werden. Die Kontrollen finden an den Flughäfen Genf und Zürich statt. Dieser Datensatz informiert über die verschiedenen Kontrolltätigkeiten und deren Ergebnisse.",
-        "fr": "Les denrées alimentaires d’origine animale importées depuis des pays tiers sont contrôlées par le Service vétérinaire de frontière à leur arrivée en Suisse. Ces contrôles ont lieu aux aéroports de Genève et de Zurich. Ces données présentent les différentes activités de contrôle et leurs résultats.",
-        "it": "Le derrate alimentari di origine animale provenienti da Paesi terzi devono essere controllate al momento dell’importazione dal Servizio veterinario di confine. I controlli vengono effettuati negli aeroporti di Ginevra e Zurigo. Questi dati mostrano fornisce informazioni sulle varie attività di controllo e sui loro risultati.",
-        "en": "Animal-based food from third countries must be checked by the Border Veterinary Service on import into Switzerland. The checks are carried out at Geneva or Zurich airport. These data provide information on the various checks and their results."
-      },
-      "dct:license": "terms_by"
-    }
-  ],
-  "bv:opendata_swiss": {
-    "bv:mustBePublished": "FALSE"
-  },
-  "bv:i14y": {
-    "bv:mustBePublished": "TRUE"
-  },
-  "productType": "dataset"
+    "dct:description": {
+        "fr": "Diese Datensammlung umfasst die Ergebnisse von risikobasierten Probenahmen im Rahmen der jährlichen Schwerpunktprogramme (SPP), die das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) in Zusammenarbeit mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) durchführt. Dabei werden an der Landesgrenze stichprobenartig ausgewählte Waren bei der Einfuhr kontrolliert. Die Proben werden für gezielte Untersuchungen an kantonale Laboratorien übermittelt. Erfasst werden Art, Herkunft und Menge der Waren, die analysierten Parameter sowie die Untersuchungsergebnisse. Die Daten dienen der Früherkennung potenzieller Risiken bei Importwaren, der Überprüfung der Einhaltung lebensmittelrechtlicher Vorgaben und der gezielten Weiterentwicklung der Risikostrategie. Sie ermöglichen eine evidenzbasierte Planung von Kontrollmassnahmen, die Priorisierung von Produktgruppen mit erhöhtem Risiko und die wirksame Zusammenarbeit zwischen Bund, Kantonen und internationalen Partnern.",
+        "de": "Diese Datensammlung umfasst die Ergebnisse von risikobasierten Probenahmen im Rahmen der jährlichen Schwerpunktprogramme (SPP), die das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) in Zusammenarbeit mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) durchführt. Dabei werden an der Landesgrenze stichprobenartig ausgewählte Waren bei der Einfuhr kontrolliert. Die Proben werden für gezielte Untersuchungen an kantonale Laboratorien übermittelt. Erfasst werden Art, Herkunft und Menge der Waren, die analysierten Parameter sowie die Untersuchungsergebnisse. Die Daten dienen der Früherkennung potenzieller Risiken bei Importwaren, der Überprüfung der Einhaltung lebensmittelrechtlicher Vorgaben und der gezielten Weiterentwicklung der Risikostrategie. Sie ermöglichen eine evidenzbasierte Planung von Kontrollmassnahmen, die Priorisierung von Produktgruppen mit erhöhtem Risiko und die wirksame Zusammenarbeit zwischen Bund, Kantonen und internationalen Partnern."
+    },
+    "dct:accessRights": "RESTRICTED",
+    "dct:publisher": "BLV-OSAV-USAV-FSVO",
+    "dcat:contactPoint": {
+        "schema:name": "BLV, LME, Koordination und Überwachung",
+        "schema:email": "lme@blv.admin.ch"
+    },
+    "dct:issued": "2014-01-01",
+    "dcatap:availability": "STABLE",
+    "dcat:keyword": [
+        "Kontrolle",
+        "Lebensmittel",
+        "Laboranalysen",
+        "Grenze",
+        "Zoll",
+        "BAZG"
+    ],
+    "dct:accrualPeriodicity": "ANNUAL",
+    "dct:modified": "2025-09-10",
+    "prov:qualifiedAttribution": [
+        {
+            "prov:agent": "p-1YFBMPWKZ",
+            "dcat:hadRole": "dataOwner"
+        },
+        {
+            "prov:agent": "p-3611054",
+            "dcat:hadRole": "dataSteward"
+        }
+    ],
+    "adms:status": "published",
+    "bv:classification": "none",
+    "bv:personalData": "none",
+    "bv:typeOfData": "primaryThematicData",
+    "bv:archivalValue": "TRUE",
+    "dcat:theme": [
+        "health"
+    ],
+    "dct:spatial": "NO",
+    "dcat:distribution": [
+        {
+            "dct:identifier": "FSVO_D00020_1",
+            "dcat:accessURL": "https://opendata.swiss/de/dataset/kontrollen-bei-der-einfuhr-von-tierischen-lebensmitteln-aus-drittstaaten",
+            "adms:status": "published",
+            "dct:format": "CSV",
+            "dct:modified": "2026-12-10",
+            "dct:title": {
+                "de": "Kontrollen bei der Einfuhr von tierischen Lebensmitteln aus Drittstaaten",
+                "fr": "Contrôles des importations de denrées alimentaires d’origine animale en provenance de pays tiers",
+                "it": "Controlli all’importazione di derrate alimentari di origine animale provenienti da paesi terzi",
+                "en": "Import controls for animal-based foods from third countries"
+            },
+            "dct:description": {
+                "de": "Lebensmittel tierischer Herkunft aus Drittstaaten müssen bei der Einfuhr in die Schweiz durch den grenztierärztlichen Dienst kontrolliert werden. Die Kontrollen finden an den Flughäfen Genf und Zürich statt. Dieser Datensatz informiert über die verschiedenen Kontrolltätigkeiten und deren Ergebnisse.",
+                "fr": "Les denrées alimentaires d’origine animale importées depuis des pays tiers sont contrôlées par le Service vétérinaire de frontière à leur arrivée en Suisse. Ces contrôles ont lieu aux aéroports de Genève et de Zurich. Ces données présentent les différentes activités de contrôle et leurs résultats.",
+                "it": "Le derrate alimentari di origine animale provenienti da Paesi terzi devono essere controllate al momento dell’importazione dal Servizio veterinario di confine. I controlli vengono effettuati negli aeroporti di Ginevra e Zurigo. Questi dati mostrano fornisce informazioni sulle varie attività di controllo e sui loro risultati.",
+                "en": "Animal-based food from third countries must be checked by the Border Veterinary Service on import into Switzerland. The checks are carried out at Geneva or Zurich airport. These data provide information on the various checks and their results."
+            },
+            "dct:license": "terms_by"
+        }
+    ],
+    "bv:opendata_swiss": {
+        "bv:mustBePublished": "FALSE"
+    },
+    "bv:i14y": {
+        "bv:mustBePublished": "TRUE"
+    },
+    "productType": "dataset"
 }
