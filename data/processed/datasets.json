@@ -105,7 +105,7 @@
         "dct:modified": "2025-09-10",
         "adms:status": "published",
         "bv:classification": "none",
-        "bv:personalData": "personalData",
+        "bv:personalData": "none",
         "bv:typeOfData": "primaryThematicData",
         "bv:archivalValue": "TRUE",
         "dcat:theme": [
@@ -148,7 +148,7 @@
             "'TRUE' is not of type 'boolean'",
             "'dct:modified' is a required property"
         ],
-        "quality": 2192.2
+        "quality": 2190.6
     },
     {
         "rdf:type": "dcat:Dataset",
