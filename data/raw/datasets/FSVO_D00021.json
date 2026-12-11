@@ -1,78 +1,78 @@
 {
-  "dct:identifier": "FSVO_D00021",
-  "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
-  "dct:title": {
-    "fr": "Salzstudie",
-    "de": "Salzstudie",
-    "en": "Salzstudie",
-    "it": "Salzstudie"
-  },
-  "dct:description": {
-    "fr": "Die vorliegende Datensammlung basiert auf den Ergebnissen der vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) initiierten nationalen Salzstudie. Im Rahmen dieser Erhebung wurden unter anderem der tägliche Salzkonsum von Erwachsenen in der Schweiz mittels 24-Stunden-Urinanalysen erfasst. Ergänzend wurden gesundheitsrelevante Parameter wie die Kaliumaufnahme, der Blutdruck sowie der Body-Mass-Index (BMI) dokumentiert. Die Datenerhebung erfolgte auf Basis einer repräsentativen Stichprobe und wurde unter Anwendung standardisierter und qualitätsgesicherter Verfahren durchgeführt. Ziel dieser Datensammlung ist die umfassende Erfassung des aktuellen Status der Salzaufnahme in der Bevölkerung, die Analyse potenzieller gesundheitlicher Zusammenhänge sowie die Ableitung des Handlungsbedarfs im Bereich der öffentlichen Ernährungsgesundheit. Die erhobenen Daten bilden eine evidenzbasierte Grundlage für die Entwicklung und Umsetzung von Massnahmen zur Reduktion des Salzkonsums sowie zur Prävention nichtübertragbarer Erkrankungen, insbesondere arterieller Hypertonie und kardiovaskulärer Erkrankungen. Darüber hinaus ermöglicht die Datensammlung die Analyse zeitlicher Trends, die Identifikation spezifischer Risikogruppen sowie die Evaluation bestehender und zukünftiger Interventionsstrategien im Kontext der Schweizer Ernährungsstrategie.",
-    "de": "Die vorliegende Datensammlung basiert auf den Ergebnissen der vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) initiierten nationalen Salzstudie. Im Rahmen dieser Erhebung wurden unter anderem der tägliche Salzkonsum von Erwachsenen in der Schweiz mittels 24-Stunden-Urinanalysen erfasst. Ergänzend wurden gesundheitsrelevante Parameter wie die Kaliumaufnahme, der Blutdruck sowie der Body-Mass-Index (BMI) dokumentiert. Die Datenerhebung erfolgte auf Basis einer repräsentativen Stichprobe und wurde unter Anwendung standardisierter und qualitätsgesicherter Verfahren durchgeführt. Ziel dieser Datensammlung ist die umfassende Erfassung des aktuellen Status der Salzaufnahme in der Bevölkerung, die Analyse potenzieller gesundheitlicher Zusammenhänge sowie die Ableitung des Handlungsbedarfs im Bereich der öffentlichen Ernährungsgesundheit. Die erhobenen Daten bilden eine evidenzbasierte Grundlage für die Entwicklung und Umsetzung von Massnahmen zur Reduktion des Salzkonsums sowie zur Prävention nichtübertragbarer Erkrankungen, insbesondere arterieller Hypertonie und kardiovaskulärer Erkrankungen. Darüber hinaus ermöglicht die Datensammlung die Analyse zeitlicher Trends, die Identifikation spezifischer Risikogruppen sowie die Evaluation bestehender und zukünftiger Interventionsstrategien im Kontext der Schweizer Ernährungsstrategie."
-  },
-  "dct:accessRights": "PUBLIC",
-  "dct:publisher": "BLV-OSAV-USAV-FSVO",
-  "dcat:contactPoint": {
-    "schema:name": "BLV, LME, Ernährung",
-    "schema:email": "ernaehrung@blv.admin.ch"
-  },
-  "dct:issued": "2023-01-01",
-  "dcatap:availability": "STABLE",
-  "dcat:keyword": [
-    "Lebensmittel",
-    "Ernährung",
-    "Salz"
-  ],
-  "dct:accrualPeriodicity": "ANNUAL",
-  "dct:modified": "2025-09-10",
-  "prov:qualifiedAttribution": [
-    {
-      "prov:agent": "p-7711752",
-      "dcat:hadRole": "dataOwner"
+    "dct:identifier": "FSVO_D00021",
+    "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/FSVO_Default_Image.jpg",
+    "dct:title": {
+        "fr": "Salzstudie",
+        "de": "Salzstudie",
+        "en": "Salzstudie",
+        "it": "Salzstudie"
     },
-    {
-      "prov:agent": "p-3922768",
-      "dcat:hadRole": "dataSteward"
-    }
-  ],
-  "adms:status": "published",
-  "bv:classification": "none",
-  "bv:personalData": "none",
-  "bv:typeOfData": "primaryThematicData",
-  "bv:archivalValue": "TRUE",
-  "dcat:theme": [
-    "health"
-  ],
-  "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/lebensmittel-und-ernaehrung/forschung/gesundheitliche-risiken/ernaehrungsrisiken/salzstudie.html",
-  "dct:spatial": "YES",
-  "bv:itSystem": "FSVO Data Repository",
-  "dcat:distribution": [
-    {
-      "dct:identifier": "FSVO_D00021_1",
-      "dcat:accessURL": "https://opendata.swiss/de/dataset/salz-in-fertiggerichten",
-      "adms:status": "published",
-      "dcatap:availability": "AVAILABLE",
-      "dct:format": "CSV",
-      "dct:modified": "2026-12-10",
-      "dct:title": {
-        "de": "Salz in Fertiggerichten",
-        "fr": "Le sel dans les plats cuisinés",
-        "it": "Il sale nei piatti pronti"
-      },
-      "dct:description": {
-        "de": "Die Schweizer Bevölkerung konsumiert deutlich mehr Salz als die Weltgesundheitsorganisation (WHO) empfiehlt. Zu viel Salz kann sich negativ auf den Blutdruck auswirken und damit die Gesundheit gefährden. Das BLV setzt sich deshalb für eine Reduktion des Salzkonsums ein. Um einen Beitrag an die Gesundheit der Bevölkerung zu leisten, will das BLV, gestützt auf die Schweizer Ernährungsstrategie, die Bestrebungen zur Salzreduktion in verarbeiteten Lebensmitteln vorantreiben. Denn aus ihnen stammt der hauptsächliche Anteil des Salzes, das die Bevölkerung zu sich nimmt. Die hier bereitgestellten Daten enthalten die Ergebnisse der Bestandsaufnahme zum Salzgehalt in Fertiggerichten im Zeitraum 2023/2024.",
-        "fr": "La population suisse consomme une quantité de sel nettement plus élevée que celle recommandée par l’Organisation mondiale de la santé (OMS). Une consommation excessive de sel peut avoir des répercussions négatives sur la tension artérielle et donc sur la santé. C’est pourquoi l’OSAV s’engage pour faire baisser la consommation de sel en Suisse. Pour contribuer à la santé de la population, l’OSAV veut, basé sur la Stratégie suisse de nutrition, poursuivre les efforts consentis pour réduire la quantité de sel contenu dans les aliments transformés. Ces aliments constituent en effet la principale source de sel de la population. Les données fournies ici contiennent les résultats de l'inventaire de la teneur en sel des plats cuisinés pour la période 2023/2024.",
-        "it": "In Svizzera la popolazione consuma molto più sale di quanto raccomandato dall’Organizzazione mondiale della sanità (OMS). Un’assunzione eccessiva di sale può ripercuotersi negativamente sulla pressione arteriosa e rappresentare così un pericolo per la salute. Per queste ragioni, l’USAV promuove attivamente la riduzione del consumo di sale. Al fine di contribuire alla salute della popolazione, l’USAV, sulla base della Strategia nutrizionale svizzera, intende promuovere gli sforzi per ridurre il sale nelle derrate alimentari trasformate. La maggior parte del sale assunto dalla popolazione proviene infatti da questo tipo di alimenti. I dati qui forniti contengono i risultati dell'inventario del contenuto di sale nei piatti pronti per il periodo 2023/2024."
-      },
-      "dct:license": "terms_by"
-    }
-  ],
-  "bv:opendata_swiss": {
-    "bv:mustBePublished": "TRUE"
-  },
-  "bv:i14y": {
-    "bv:mustBePublished": "TRUE"
-  },
-  "productType": "dataset"
+    "dct:description": {
+        "fr": "Die vorliegende Datensammlung basiert auf den Ergebnissen der vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) initiierten nationalen Salzstudie. Im Rahmen dieser Erhebung wurden unter anderem der tägliche Salzkonsum von Erwachsenen in der Schweiz mittels 24-Stunden-Urinanalysen erfasst. Ergänzend wurden gesundheitsrelevante Parameter wie die Kaliumaufnahme, der Blutdruck sowie der Body-Mass-Index (BMI) dokumentiert. Die Datenerhebung erfolgte auf Basis einer repräsentativen Stichprobe und wurde unter Anwendung standardisierter und qualitätsgesicherter Verfahren durchgeführt. Ziel dieser Datensammlung ist die umfassende Erfassung des aktuellen Status der Salzaufnahme in der Bevölkerung, die Analyse potenzieller gesundheitlicher Zusammenhänge sowie die Ableitung des Handlungsbedarfs im Bereich der öffentlichen Ernährungsgesundheit. Die erhobenen Daten bilden eine evidenzbasierte Grundlage für die Entwicklung und Umsetzung von Massnahmen zur Reduktion des Salzkonsums sowie zur Prävention nichtübertragbarer Erkrankungen, insbesondere arterieller Hypertonie und kardiovaskulärer Erkrankungen. Darüber hinaus ermöglicht die Datensammlung die Analyse zeitlicher Trends, die Identifikation spezifischer Risikogruppen sowie die Evaluation bestehender und zukünftiger Interventionsstrategien im Kontext der Schweizer Ernährungsstrategie.",
+        "de": "Die vorliegende Datensammlung basiert auf den Ergebnissen der vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) initiierten nationalen Salzstudie. Im Rahmen dieser Erhebung wurden unter anderem der tägliche Salzkonsum von Erwachsenen in der Schweiz mittels 24-Stunden-Urinanalysen erfasst. Ergänzend wurden gesundheitsrelevante Parameter wie die Kaliumaufnahme, der Blutdruck sowie der Body-Mass-Index (BMI) dokumentiert. Die Datenerhebung erfolgte auf Basis einer repräsentativen Stichprobe und wurde unter Anwendung standardisierter und qualitätsgesicherter Verfahren durchgeführt. Ziel dieser Datensammlung ist die umfassende Erfassung des aktuellen Status der Salzaufnahme in der Bevölkerung, die Analyse potenzieller gesundheitlicher Zusammenhänge sowie die Ableitung des Handlungsbedarfs im Bereich der öffentlichen Ernährungsgesundheit. Die erhobenen Daten bilden eine evidenzbasierte Grundlage für die Entwicklung und Umsetzung von Massnahmen zur Reduktion des Salzkonsums sowie zur Prävention nichtübertragbarer Erkrankungen, insbesondere arterieller Hypertonie und kardiovaskulärer Erkrankungen. Darüber hinaus ermöglicht die Datensammlung die Analyse zeitlicher Trends, die Identifikation spezifischer Risikogruppen sowie die Evaluation bestehender und zukünftiger Interventionsstrategien im Kontext der Schweizer Ernährungsstrategie."
+    },
+    "dct:accessRights": "PUBLIC",
+    "dct:publisher": "BLV-OSAV-USAV-FSVO",
+    "dcat:contactPoint": {
+        "schema:name": "BLV, LME, Ernährung",
+        "schema:email": "ernaehrung@blv.admin.ch"
+    },
+    "dct:issued": "2023-01-01",
+    "dcatap:availability": "STABLE",
+    "dcat:keyword": [
+        "Lebensmittel",
+        "Ernährung",
+        "Salz"
+    ],
+    "dct:accrualPeriodicity": "ANNUAL",
+    "dct:modified": "2025-09-10",
+    "prov:qualifiedAttribution": [
+        {
+            "prov:agent": "p-7711752",
+            "dcat:hadRole": "dataOwner"
+        },
+        {
+            "prov:agent": "p-3922768",
+            "dcat:hadRole": "dataSteward"
+        }
+    ],
+    "adms:status": "published",
+    "bv:classification": "none",
+    "bv:personalData": "none",
+    "bv:typeOfData": "primaryThematicData",
+    "bv:archivalValue": "TRUE",
+    "dcat:theme": [
+        "health"
+    ],
+    "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/lebensmittel-und-ernaehrung/forschung/gesundheitliche-risiken/ernaehrungsrisiken/salzstudie.html",
+    "dct:spatial": "YES",
+    "bv:itSystem": "FSVO Data Repository",
+    "dcat:distribution": [
+        {
+            "dct:identifier": "FSVO_D00021_1",
+            "dcat:accessURL": "https://opendata.swiss/de/dataset/salz-in-fertiggerichten",
+            "adms:status": "published",
+            "dcatap:availability": "AVAILABLE",
+            "dct:format": "CSV",
+            "dct:modified": "2026-12-10",
+            "dct:title": {
+                "de": "Salz in Fertiggerichten",
+                "fr": "Le sel dans les plats cuisinés",
+                "it": "Il sale nei piatti pronti"
+            },
+            "dct:description": {
+                "de": "Die Schweizer Bevölkerung konsumiert deutlich mehr Salz als die Weltgesundheitsorganisation (WHO) empfiehlt. Zu viel Salz kann sich negativ auf den Blutdruck auswirken und damit die Gesundheit gefährden. Das BLV setzt sich deshalb für eine Reduktion des Salzkonsums ein. Um einen Beitrag an die Gesundheit der Bevölkerung zu leisten, will das BLV, gestützt auf die Schweizer Ernährungsstrategie, die Bestrebungen zur Salzreduktion in verarbeiteten Lebensmitteln vorantreiben. Denn aus ihnen stammt der hauptsächliche Anteil des Salzes, das die Bevölkerung zu sich nimmt. Die hier bereitgestellten Daten enthalten die Ergebnisse der Bestandsaufnahme zum Salzgehalt in Fertiggerichten im Zeitraum 2023/2024.",
+                "fr": "La population suisse consomme une quantité de sel nettement plus élevée que celle recommandée par l’Organisation mondiale de la santé (OMS). Une consommation excessive de sel peut avoir des répercussions négatives sur la tension artérielle et donc sur la santé. C’est pourquoi l’OSAV s’engage pour faire baisser la consommation de sel en Suisse. Pour contribuer à la santé de la population, l’OSAV veut, basé sur la Stratégie suisse de nutrition, poursuivre les efforts consentis pour réduire la quantité de sel contenu dans les aliments transformés. Ces aliments constituent en effet la principale source de sel de la population. Les données fournies ici contiennent les résultats de l'inventaire de la teneur en sel des plats cuisinés pour la période 2023/2024.",
+                "it": "In Svizzera la popolazione consuma molto più sale di quanto raccomandato dall’Organizzazione mondiale della sanità (OMS). Un’assunzione eccessiva di sale può ripercuotersi negativamente sulla pressione arteriosa e rappresentare così un pericolo per la salute. Per queste ragioni, l’USAV promuove attivamente la riduzione del consumo di sale. Al fine di contribuire alla salute della popolazione, l’USAV, sulla base della Strategia nutrizionale svizzera, intende promuovere gli sforzi per ridurre il sale nelle derrate alimentari trasformate. La maggior parte del sale assunto dalla popolazione proviene infatti da questo tipo di alimenti. I dati qui forniti contengono i risultati dell'inventario del contenuto di sale nei piatti pronti per il periodo 2023/2024."
+            },
+            "dct:license": "terms_by"
+        }
+    ],
+    "bv:opendata_swiss": {
+        "bv:mustBePublished": "TRUE"
+    },
+    "bv:i14y": {
+        "bv:mustBePublished": "TRUE"
+    },
+    "productType": "dataset"
 }
