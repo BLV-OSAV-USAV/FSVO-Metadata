@@ -1,82 +1,82 @@
 {
-  "dct:identifier": "FSVO_D00035",
-  "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/Red_Vineyard.jpg",
-  "dct:title": {
-    "fr": "Pflanzenschutzmittelverzeichnis",
-    "de": "Pflanzenschutzmittelverzeichnis",
-    "en": "Pflanzenschutzmittelverzeichnis",
-    "it": "Pflanzenschutzmittelverzeichnis"
-  },
-  "dct:description": {
-    "fr": "Les produits phytosanitaires autorisés sont répertoriés dans le registre des produits phytosanitaires. Ce registre contient des informations sur les substances actives, les phytoprotecteurs et les synergistes contenus dans les produits, sur le titulaire de l'autorisation, sur l'utilisation prévue, sur les restrictions d'utilisation, sur les doses d'application, sur l'étiquetage des dangers et sur les conditions d'utilisation.\nLes produits phytosanitaires dont l'autorisation a été révoquée restent inscrits dans le registre jusqu'à l'expiration de la période d'utilisation.",
-    "de": "Zugelassene Pflanzenschutzmittel werden im Pflanzenschutzmittelverzeichnis aufgelistet. Das Verzeichnis enthält Angaben zu den enthaltenen Wirkstoffen, Safenern und Synergisten, zur Zulassungsinhaberin, zur vorgesehenen Anwendung, zu Anwendungseinschränkungen, Aufwandmengen, Gefahrenkennzeichnung und zu Anwendungsauflagen.\nPflanzenschutzmittel, deren Zulassung widerrufen wurde werden noch bis zum Ablauf der Verwendungsfrist im Verzeichnis geführt."
-  },
-  "dct:accessRights": "PUBLIC",
-  "dct:publisher": "BLV-OSAV-USAV-FSVO",
-  "dcat:contactPoint": {
-    "schema:name": "BLV, Zulassungsstelle PSM",
-    "schema:email": "pflanzenschutzmittel@blv.admin.ch"
-  },
-  "dct:issued": "2026-01-14",
-  "dcatap:availability": "STABLE",
-  "dcat:keyword": [
-    "Pflanzenschutzmittel, Zulassung, Bewilligung"
-  ],
-  "dct:accrualPeriodicity": "CONT",
-  "dct:modified": "2026-01-14",
-  "prov:qualifiedAttribution": [
-    {
-      "prov:agent": "p-1XHMH0D35",
-      "dcat:hadRole": "dataOwner"
-    },
-    {
-      "prov:agent": "p-1XHMGZCHC",
-      "dcat:hadRole": "dataSteward"
-    }
-  ],
-  "adms:status": "published",
-  "bv:classification": "none",
-  "bv:personalData": "none",
-  "bv:typeOfData": "thematicData",
-  "bv:archivalValue": "yes",
-  "dcat:theme": [
-    "agriculture, nantional-economy, territory, health"
-  ],
-  "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/zulassung-pflanzenschutzmittel/zugelassene-pflanzenschutzmittel/pflanzenschutzmittelverzeichnis.html",
-  "dct:spatial": "no",
-  "dcatap:applicableLegislation": [
-    "https://www.fedlex.admin.ch/eli/cc/2025/565/de"
-  ],
-  "dcat:distribution": [
-    {
-      "dct:identifier": "FSVO_D00035_1",
-      "dcat:accessURL": "https://opendata.swiss/de/dataset/pflanzenschutzmittelverzeichnis",
-      "adms:status": "published",
-      "dcatap:availability": "AVAILABLE",
-      "dct:format": "XML, SPARQL",
-      "dct:modified": "2026-12-10",
-      "dct:title": {
+    "dct:identifier": "FSVO_D00035",
+    "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/Red_Vineyard.jpg",
+    "dct:title": {
+        "fr": "Pflanzenschutzmittelverzeichnis",
         "de": "Pflanzenschutzmittelverzeichnis",
-        "fr": "Index des produits phytosanitaires",
-        "it": "Elenco dei prodotti fitosanitari",
-        "en": "Plant protection products directory"
-      },
-      "dct:description": {
-        "de": "Das Pflanzenschutzmittelverzeichnis enthält alle in der Schweiz bewilligten Pflanzenschutzmittel. Es bietet Informationen zu zugelassenen Anwendungen, Auflagen, Kennzeichnung, Parallelimporten und Datenformaten. Im Pflanzenschutzmittelverzeichnis sind alle bewilligten Pflanzenschutzmittel aufgeführt. Es enthält Angaben zu:\n\nzugelassenen Anwendungen und Anwendungseinschränkungen\nAufwandmengen und Anwendungsauflagen\nEinstufung und Kennzeichnung\n\nAuch Produkte, die für den Parallelimport zugelassen sind, sind im Verzeichnis enthalten.",
-        "fr": "L’index des produits phytosanitaires recense tous les produits phytosanitaires homologués en Suisse. Il informe sur les applications, les charges, l’étiquetage et les importations parallèles. Ces données sont aussi disponibles dans un autre format L’index recense tous les produits phytosanitaires homologués et fournit les indications suivantes:\n\napplications autorisées et restrictions\ndosages et charges\nclassification et étiquetage\n\nLes produits dont l’importation parallèle est admise sont également répertoriés dans l’index.",
-        "it": "L’elenco dei prodotti fitosanitari contiene tutti i prodotti fitosanitari autorizzati in Svizzera. Fornisce informazioni su impieghi omologati, condizioni, etichettatura, importazioni parallele e formati dei dati. Nell’elenco dei prodotti fitosanitari figurano tutti i prodotti fitosanitari autorizzati. Esso contiene indicazioni su:\n\nimpieghi omologati e restrizioni d’uso\ndosi di applicazione e condizioni d’uso\nclassificazione ed etichettatura.\n\nL’elenco contiene anche i prodotti omologati per l’importazione parallela.",
-        "en": "The plant protection products directory contains all plant protection products approved in Switzerland. It provides information on authorized uses, conditions, labeling, parallel imports, and data formats. The plant protection products directory lists all approved plant protection products. It includes information on:\n\nauthorized uses and application restrictions\napplication rates and conditions\nclassification and labeling\n\nProducts authorized for parallel import are also included in the directory."
-      },
-      "dct:license": "terms_by"
-    }
-  ],
-  "bv:opendata_swiss": {
-    "bv:mustBePublished": "yes",
-    "dct:identifier": "pflanzenschutzmittelverzeichnis@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
-    "dcat:accessURL": "https://opendata.swiss/de/dataset/pflanzenschutzmittelverzeichnis"
-  },
-  "bv:i14y": {
-    "bv:mustBePublished": "yes"
-  },
-  "productType": "dataset"
+        "en": "Pflanzenschutzmittelverzeichnis",
+        "it": "Pflanzenschutzmittelverzeichnis"
+    },
+    "dct:description": {
+        "fr": "Les produits phytosanitaires autorisés sont répertoriés dans le registre des produits phytosanitaires. Ce registre contient des informations sur les substances actives, les phytoprotecteurs et les synergistes contenus dans les produits, sur le titulaire de l'autorisation, sur l'utilisation prévue, sur les restrictions d'utilisation, sur les doses d'application, sur l'étiquetage des dangers et sur les conditions d'utilisation.\nLes produits phytosanitaires dont l'autorisation a été révoquée restent inscrits dans le registre jusqu'à l'expiration de la période d'utilisation.",
+        "de": "Zugelassene Pflanzenschutzmittel werden im Pflanzenschutzmittelverzeichnis aufgelistet. Das Verzeichnis enthält Angaben zu den enthaltenen Wirkstoffen, Safenern und Synergisten, zur Zulassungsinhaberin, zur vorgesehenen Anwendung, zu Anwendungseinschränkungen, Aufwandmengen, Gefahrenkennzeichnung und zu Anwendungsauflagen.\nPflanzenschutzmittel, deren Zulassung widerrufen wurde werden noch bis zum Ablauf der Verwendungsfrist im Verzeichnis geführt."
+    },
+    "dct:accessRights": "PUBLIC",
+    "dct:publisher": "BLV-OSAV-USAV-FSVO",
+    "dcat:contactPoint": {
+        "schema:name": "BLV, Zulassungsstelle PSM",
+        "schema:email": "pflanzenschutzmittel@blv.admin.ch"
+    },
+    "dct:issued": "2026-01-14",
+    "dcatap:availability": "STABLE",
+    "dcat:keyword": [
+        "Pflanzenschutzmittel, Zulassung, Bewilligung"
+    ],
+    "dct:accrualPeriodicity": "CONT",
+    "dct:modified": "2026-01-14",
+    "prov:qualifiedAttribution": [
+        {
+            "prov:agent": "p-1XHMH0D35",
+            "dcat:hadRole": "dataOwner"
+        },
+        {
+            "prov:agent": "p-1XHMGZCHC",
+            "dcat:hadRole": "dataSteward"
+        }
+    ],
+    "adms:status": "published",
+    "bv:classification": "none",
+    "bv:personalData": "none",
+    "bv:typeOfData": "thematicData",
+    "bv:archivalValue": "yes",
+    "dcat:theme": [
+        "agriculture, nantional-economy, territory, health"
+    ],
+    "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/zulassung-pflanzenschutzmittel/zugelassene-pflanzenschutzmittel/pflanzenschutzmittelverzeichnis.html",
+    "dct:spatial": "no",
+    "dcatap:applicableLegislation": [
+        "https://www.fedlex.admin.ch/eli/cc/2025/565/de"
+    ],
+    "dcat:distribution": [
+        {
+            "dct:identifier": "FSVO_D00035_1",
+            "dcat:accessURL": "https://opendata.swiss/de/dataset/pflanzenschutzmittelverzeichnis",
+            "adms:status": "published",
+            "dcatap:availability": "AVAILABLE",
+            "dct:format": "XML, SPARQL",
+            "dct:modified": "2026-12-10",
+            "dct:title": {
+                "de": "Pflanzenschutzmittelverzeichnis",
+                "fr": "Index des produits phytosanitaires",
+                "it": "Elenco dei prodotti fitosanitari",
+                "en": "Plant protection products directory"
+            },
+            "dct:description": {
+                "de": "Das Pflanzenschutzmittelverzeichnis enthält alle in der Schweiz bewilligten Pflanzenschutzmittel. Es bietet Informationen zu zugelassenen Anwendungen, Auflagen, Kennzeichnung, Parallelimporten und Datenformaten. Im Pflanzenschutzmittelverzeichnis sind alle bewilligten Pflanzenschutzmittel aufgeführt. Es enthält Angaben zu:\n\nzugelassenen Anwendungen und Anwendungseinschränkungen\nAufwandmengen und Anwendungsauflagen\nEinstufung und Kennzeichnung\n\nAuch Produkte, die für den Parallelimport zugelassen sind, sind im Verzeichnis enthalten.",
+                "fr": "L’index des produits phytosanitaires recense tous les produits phytosanitaires homologués en Suisse. Il informe sur les applications, les charges, l’étiquetage et les importations parallèles. Ces données sont aussi disponibles dans un autre format L’index recense tous les produits phytosanitaires homologués et fournit les indications suivantes:\n\napplications autorisées et restrictions\ndosages et charges\nclassification et étiquetage\n\nLes produits dont l’importation parallèle est admise sont également répertoriés dans l’index.",
+                "it": "L’elenco dei prodotti fitosanitari contiene tutti i prodotti fitosanitari autorizzati in Svizzera. Fornisce informazioni su impieghi omologati, condizioni, etichettatura, importazioni parallele e formati dei dati. Nell’elenco dei prodotti fitosanitari figurano tutti i prodotti fitosanitari autorizzati. Esso contiene indicazioni su:\n\nimpieghi omologati e restrizioni d’uso\ndosi di applicazione e condizioni d’uso\nclassificazione ed etichettatura.\n\nL’elenco contiene anche i prodotti omologati per l’importazione parallela.",
+                "en": "The plant protection products directory contains all plant protection products approved in Switzerland. It provides information on authorized uses, conditions, labeling, parallel imports, and data formats. The plant protection products directory lists all approved plant protection products. It includes information on:\n\nauthorized uses and application restrictions\napplication rates and conditions\nclassification and labeling\n\nProducts authorized for parallel import are also included in the directory."
+            },
+            "dct:license": "terms_by"
+        }
+    ],
+    "bv:opendata_swiss": {
+        "bv:mustBePublished": "yes",
+        "dct:identifier": "pflanzenschutzmittelverzeichnis@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
+        "dcat:accessURL": "https://opendata.swiss/de/dataset/pflanzenschutzmittelverzeichnis"
+    },
+    "bv:i14y": {
+        "bv:mustBePublished": "yes"
+    },
+    "productType": "dataset"
 }
