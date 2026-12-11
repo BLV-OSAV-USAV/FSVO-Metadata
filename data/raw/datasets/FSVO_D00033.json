@@ -1,64 +1,85 @@
 {
-    "dct:identifier": "FSVO_D00033",
-    "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANdCattle.jpg",
-    "dct:title": {
-        "fr": "Tierseuchenmeldungen (InfoSM)",
-        "de": "Tierseuchenmeldungen (InfoSM)",
-        "en": "Tierseuchenmeldungen (InfoSM)",
-        "it": "Tierseuchenmeldungen (InfoSM)"
+  "dct:identifier": "FSVO_D00033",
+  "schema:image": "https://raw.githubusercontent.com/BLV-OSAV-USAV/FSVO-Metadata/refs/heads/main/data/images/HorsesANdCattle.jpg",
+  "dct:title": {
+    "fr": "Tierseuchenmeldungen (InfoSM)",
+    "de": "Tierseuchenmeldungen (InfoSM)",
+    "en": "Tierseuchenmeldungen (InfoSM)",
+    "it": "Tierseuchenmeldungen (InfoSM)"
+  },
+  "dct:description": {
+    "fr": "La collecte de données « Déclarations d'épizooties » sert à enregistrer, vérifier et gérer les cas d'épizooties soumis à déclaration en Suisse. Elle contient des données structurées sur les cas confirmés d'épizooties, y compris l'espèce animale, le nombre d'animaux concernés, les exploitations concernées, les diagnostics, les mesures prises et la répartition géographique. Les services vétérinaires cantonaux enregistrent ces notifications dans l'application ASAN. Après un examen technique, les cas sont validés pour publication par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).\n\nLa collecte de données permet d'avoir une vue d'ensemble centralisée et actualisée de la situation épidémiologique et sert de base aux obligations de déclaration nationales et internationales. Elle sert à la détection précoce des foyers, à la coordination des mesures de lutte et à l'évaluation des risques. La collecte de données contribue ainsi de manière décisive à la santé animale, au respect des obligations internationales et au maintien du statut de pays indemne de maladies animales en Suisse.",
+    "de": "Die Datensammlung «Tierseuchenmeldungen» dient der Erfassung, Prüfung und Verwaltung meldepflichtiger Tierseuchenfälle in der Schweiz. Sie enthält strukturierte Daten zu  Bestätigungsfällen von Tierseuchen, inklusive Tierart, Anzahl betroffener Tiere, betroffener Betriebe, Diagnosen, Massnahmen und geografischer Verteilung. Die kantonalen Veterinärdienste erfassen diese Meldungen in der Applikation ASAN. Nach einer fachlichen Prüfung werden die Fälle vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) zur Veröffentlichung freigegeben.\n\nDie Datensammlung ermöglicht die zentrale, aktuelle Übersicht über das Seuchengeschehen und bildet die Grundlage für nationale und internationale Meldepflichten. Sie dient der Früherkennung von Ausbrüchen, der Koordination von Bekämpfungsmassnahmen sowie der Risikobewertung. Die Datensammlung trägt damit entscheidend zur Tiergesundheit, zur Einhaltung internationaler Verpflichtungen und zur Aufrechterhaltung des Tierseuchenfreiheitsstatus der Schweiz bei."
+  },
+  "dct:accessRights": "RESTRICTED",
+  "dct:publisher": "BLV-OSAV-USAV-FSVO",
+  "dcat:contactPoint": {
+    "schema:name": "BLV, TGTS, Tiergesundheit",
+    "schema:email": "infotgts@blv.admin.ch"
+  },
+  "dct:issued": "2025-01-01",
+  "dcatap:availability": "STABLE",
+  "dcat:keyword": [
+    "InfoSM",
+    "Tierseuchen",
+    "meldepflicht",
+    "ASAN"
+  ],
+  "dct:accrualPeriodicity": "CONT",
+  "dct:modified": "2025-12-02",
+  "prov:qualifiedAttribution": [
+    {
+      "prov:agent": "p-9089108",
+      "dcat:hadRole": "dataOwner"
     },
-    "dct:description": {
-        "fr": "La collecte de données « Déclarations d'épizooties » sert à enregistrer, vérifier et gérer les cas d'épizooties soumis à déclaration en Suisse. Elle contient des données structurées sur les cas confirmés d'épizooties, y compris l'espèce animale, le nombre d'animaux concernés, les exploitations concernées, les diagnostics, les mesures prises et la répartition géographique. Les services vétérinaires cantonaux enregistrent ces notifications dans l'application ASAN. Après un examen technique, les cas sont validés pour publication par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).\n\nLa collecte de données permet d'avoir une vue d'ensemble centralisée et actualisée de la situation épidémiologique et sert de base aux obligations de déclaration nationales et internationales. Elle sert à la détection précoce des foyers, à la coordination des mesures de lutte et à l'évaluation des risques. La collecte de données contribue ainsi de manière décisive à la santé animale, au respect des obligations internationales et au maintien du statut de pays indemne de maladies animales en Suisse.",
-        "de": "Die Datensammlung «Tierseuchenmeldungen» dient der Erfassung, Prüfung und Verwaltung meldepflichtiger Tierseuchenfälle in der Schweiz. Sie enthält strukturierte Daten zu  Bestätigungsfällen von Tierseuchen, inklusive Tierart, Anzahl betroffener Tiere, betroffener Betriebe, Diagnosen, Massnahmen und geografischer Verteilung. Die kantonalen Veterinärdienste erfassen diese Meldungen in der Applikation ASAN. Nach einer fachlichen Prüfung werden die Fälle vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) zur Veröffentlichung freigegeben.\n\nDie Datensammlung ermöglicht die zentrale, aktuelle Übersicht über das Seuchengeschehen und bildet die Grundlage für nationale und internationale Meldepflichten. Sie dient der Früherkennung von Ausbrüchen, der Koordination von Bekämpfungsmassnahmen sowie der Risikobewertung. Die Datensammlung trägt damit entscheidend zur Tiergesundheit, zur Einhaltung internationaler Verpflichtungen und zur Aufrechterhaltung des Tierseuchenfreiheitsstatus der Schweiz bei."
-    },
-    "dct:accessRights": "RESTRICTED",
-    "dct:publisher": "BLV-OSAV-USAV-FSVO",
-    "dcat:contactPoint": {
-        "schema:email": "infotgts@blv.admin.ch",
-        "schema:name": "BLV, TGTS, Tiergesundheit"
-    },
-    "dct:issued": "2025-01-01",
-    "dcatap:availability": "STABLE",
-    "dcat:keyword": [
-        "InfoSM",
-        "Tierseuchen",
-        "meldepflicht",
-        "ASAN"
-    ],
-    "dct:accrualPeriodicity": "CONT",
-    "dct:modified": "2025-12-02",
-    "prov:qualifiedAttribution": [
-        {
-            "prov:agent": "p-9089108",
-            "dcat:hadRole": "dataOwner"
-        },
-        {
-            "prov:agent": "p-1ZWYN10VX",
-            "dcat:hadRole": "dataSteward"
-        }
-    ],
-    "adms:status": "published",
-    "bv:classification": "none",
-    "bv:personalData": "personalData",
-    "bv:typeOfData": "primaryThematicData",
-    "bv:archivalValue": "FALSE",
-    "bv:opendata_swiss": {
-        "bv:mustBePublished": "FALSE",
-        "dct:identifier": "tierseuchen@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
-        "dcat:accessURL": "https://opendata.swiss/de/dataset/meldepflichtige-tierseuchen-in-der-schweiz"
-    },
-    "bv:i14y": {
-        "bv:mustBePublished": "TRUE"
-    },
-    "dcat:theme": [
-        "agriculture",
-        "national-economy"
-    ],
-    "dcat:landingPage": "https://www.dashboard.blv.admin.ch/animals/epizootics/infosm/2025/44",
-    "dct:spatial": "YES",
-    "dct:temporal": {},
-    "dcatap:applicableLegislation": [
-        "TSG, TSV (Art. 64, 65), BStatV (Tiergesundheitsstatistik 09.39)"
-    ],
-    "bv:itSystem": "ASAN"
+    {
+      "prov:agent": "p-1ZWYN10VX",
+      "dcat:hadRole": "dataSteward"
+    }
+  ],
+  "adms:status": "published",
+  "bv:classification": "none",
+  "bv:personalData": "personalData",
+  "bv:typeOfData": "primaryThematicData",
+  "bv:archivalValue": "FALSE",
+  "dcat:theme": [
+    "agriculture",
+    "national-economy"
+  ],
+  "dcat:landingPage": "https://www.dashboard.blv.admin.ch/animals/epizootics/infosm/2025/44",
+  "dct:spatial": "YES",
+  "dcatap:applicableLegislation": [
+    "TSG, TSV (Art. 64, 65), BStatV (Tiergesundheitsstatistik 09.39)"
+  ],
+  "bv:itSystem": "ASAN",
+  "dcat:distribution": [
+    {
+      "dct:identifier": "FSVO_D00033_1",
+      "dcat:accessURL": "https://opendata.swiss/de/dataset/meldepflichtige-tierseuchen-in-der-schweiz",
+      "adms:status": "published",
+      "dcatap:availability": "AVAILABLE",
+      "dct:format": "CSV, SPARQL",
+      "dct:modified": "2026-12-10",
+      "dct:title": {
+        "de": "Tierseuchenmeldungen in der Schweiz",
+        "fr": "Annonces des cas d‘épizootie en Suisse",
+        "it": "Notificie delle epizoozie in Svizzera"
+      },
+      "dct:description": {
+        "de": "Die Datenbank InfoSM (= Informationssystem Seuchenmeldungen) des BLV enthält Angaben zu sämtlichen Ausbrüchen meldepflichtiger Tierseuchen in der Schweiz seit 1991. Um die Daten korrekt interpretieren zu können, muss die Überwachungsstrategie für die einzelnen Tierseuchen zum Zeitpunkt der Fallmeldung einbezogen werden. Bei Fragen können Sie uns jederzeit Kontaktieren.\n\nDie Mitteilungen des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen – kurz Bulletin – publizieren wöchentlich die aktuellen Seuchenmeldungen.\n\nDie Meldepflicht (Tierseuchenverordnung Art. 61) verpflichtet alle Personen, die Tiere halten, betreuen oder behandeln dazu, Ausbrüche von Tierseuchen (Tierseuchengesetz Art. 1) oder verdächtige Beobachtungen einer Tierärztin oder einem Tierarzt zu melden. Die Meldepflicht gilt auch für Bienen, Fische und freilebende Wildtiere. Meldestellen sind der Bieneninspektor, die für die Fischerei zuständige kantonale Stelle resp. das kantonale Veterinäramt.",
+        "fr": "La banque de données InfoSM (= système d’information sur les annonces des cas d‘épizootie) de l’OSAV contient des informations sur tous les foyers d’épizooties soumises à l’annonce obligatoire recensés depuis 1991. Pour pouvoir interpréter correctement les données, il faut intégrer la stratégie de surveillance pour chaque épizootie au moment de la déclaration du cas. N'hésitez pas à nous contacter si vous avez des questions.\n\nLe Bulletin de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires – appelé aussi bulletin tout court – est le journal où sont publiés, à un intervalle régulier de 7 jours, les derniers cas d’épizooties.\n\nPar « obligation d'annoncer » (ordonnance sur les épizooties art. 61) on entend l'obligation pour toute personne qui détient, assume la garde ou soigne des animaux d'annoncer sans délai à un vétérinaire l'apparition d'une épizootie (loi sur les épizooties, art. 1) et tout symptôme suspect pouvant en faire craindre l’éclosion. Les épizooties des abeilles, des poissons et des animaux sauvages vivant dans la nature doivent elles aussi être annoncées, respectivement à l'inspecteur des ruchers, à l'autorité cantonale compétente pour la pêche, au service vétérinaire cantonal.",
+        "it": "La banca dati InfoSM (Sistema d’informazione di notifica delle epizoozie) dell’USAV è uno strumento per la consultazione di dati concernenti tutti i focolai delle epizoozie presenti in Svizzera e soggette all’obbligo di notifica dal 1991. Per interpretare correttamente i dati, è necessario includere la strategia di sorveglianza per le singole epizoozie al momento della segnalazione del caso. ontattateci per qualsiasi domanda.\n\nIl Bollettino dell’USAV pubblica le attuali notifiche di epizoozie a scadenza settimanale.\n\nIn base all'obbligo di notifica (art. 61 dell'ordinanza sulle epizoozie), chi detiene, custodisce o cura animali ha l'obbligo di notificare a un veterinario la comparsa di un'epizoozia (art. 1 della legge sulle epizoozie) e qualsiasi fatto sospetto. L'obbligo di notifica vige anche per api, pesci e animali selvatici in libertà. La notifica può essere effettuata presso l'ispettore degli apiari, l'organo cantonale competente per i pesci o l'Ufficio veterinario cantonale."
+      },
+      "dct:license": "terms_by"
+    }
+  ],
+  "bv:opendata_swiss": {
+    "bv:mustBePublished": "FALSE",
+    "dct:identifier": "tierseuchen@bundesamt-fur-lebensmittelsicherheit-und-veterinaerwesen-blv",
+    "dcat:accessURL": "https://opendata.swiss/de/dataset/meldepflichtige-tierseuchen-in-der-schweiz"
+  },
+  "bv:i14y": {
+    "bv:mustBePublished": "TRUE"
+  },
+  "productType": "dataset"
 }
