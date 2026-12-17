@@ -1058,7 +1058,7 @@
         "schemaViolations": 10,
         "schemaViolationMessages": [
             "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-9079817', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-7891691', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "None of [{'prov:agent': 'p-20MX3M5T4', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-7891691', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
             "'TRUE' is not of type 'boolean'",
             "'dct:modified' is a required property",
             "'dct:modified' is a required property",
@@ -1068,7 +1068,7 @@
             "'dct:modified' is a required property",
             "'dct:modified' is a required property"
         ],
-        "quality": 1464.909090909091
+        "quality": 1465.090909090909
     },
     {
         "rdf:type": "dcat:Dataset",
