@@ -4620,8 +4620,8 @@
         "dct:accessRights": "RESTRICTED",
         "dct:publisher": "BLV-OSAV-USAV-FSVO",
         "dcat:contactPoint": {
-            "schema:email": "pflanzenschutzmittel@blv.admin.ch",
-            "schema:name": "BLV, WG, Toxikologie PSM"
+            "schema:name": "BLV, WG, Toxikologie PSM",
+            "schema:email": "pflanzenschutzmittel@blv.admin.ch"
         },
         "dct:issued": "2026-01-14",
         "dcatap:availability": "STABLE",
@@ -4635,32 +4635,32 @@
         "bv:personalData": "sensitivePersonalData",
         "bv:typeOfData": "thematicData",
         "bv:archivalValue": "no",
+        "dcat:theme": [
+            "agriculture, national-economy, territory, health"
+        ],
+        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/zulassung-pflanzenschutzmittel/zulassungsverfahren.html",
+        "dct:spatial": "no",
+        "dcatap:applicableLegislation": [
+            "https://www.fedlex.admin.ch/eli/cc/2025/565/de"
+        ],
         "bv:opendata_swiss": {
             "bv:mustBePublished": "no"
         },
         "bv:i14y": {
             "bv:mustBePublished": "yes"
         },
-        "dcat:theme": [
-            "agriculture, national-economy, territory, health"
-        ],
-        "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/zulassung-pflanzenschutzmittel/zulassungsverfahren.html",
-        "dct:spatial": "no",
-        "dct:temporal": {},
-        "dcatap:applicableLegislation": [
-            "https://www.fedlex.admin.ch/eli/cc/2025/565/de"
-        ],
+        "productType": "dataset",
         "businessDataOwner": null,
         "schemaViolations": 6,
         "schemaViolationMessages": [
             "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-1ZSHHTS94', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-4174328', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "None of [{'prov:agent': 'p-4174328', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-4174328', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
             "'non' is not one of ['', 'none', 'internal', 'confidential', 'secret']",
             "'thematicData' is not one of ['', 'primaryThematicData', 'secondaryThematicData', 'referenceData', 'masterData', 'unstructuredData']",
             "'no' is not of type 'boolean'",
             "'agriculture, national-economy, territory, health' is not one of ['', 'work', 'construction', 'population', 'education', 'energy', 'finances', 'geography', 'legislation', 'health', 'trade', 'industry', 'crime', 'culture', 'agriculture', 'mobility', 'public-order', 'politics', 'prices', 'territory', 'social-security', 'statistical-basis', 'tourism', 'administration', 'national-economy']"
         ],
-        "quality": 378.2857142857143
+        "quality": 378.85714285714283
     },
     {
         "rdf:type": "dcat:Dataset",
