@@ -4621,7 +4621,7 @@
         "dct:publisher": "BLV-OSAV-USAV-FSVO",
         "dcat:contactPoint": {
             "schema:name": "BLV, WG, Toxikologie PSM",
-            "schema:email": "pflanzenschutzmittel@blv.admin.ch"
+            "schema:email": "wissensgrundlagen@blv.admin.ch"
         },
         "dct:issued": "2026-01-14",
         "dcatap:availability": "STABLE",
@@ -4660,7 +4660,7 @@
             "'no' is not of type 'boolean'",
             "'agriculture, national-economy, territory, health' is not one of ['', 'work', 'construction', 'population', 'education', 'energy', 'finances', 'geography', 'legislation', 'health', 'trade', 'industry', 'crime', 'culture', 'agriculture', 'mobility', 'public-order', 'politics', 'prices', 'territory', 'social-security', 'statistical-basis', 'tourism', 'administration', 'national-economy']"
         ],
-        "quality": 378.85714285714283
+        "quality": 378.42857142857144
     },
     {
         "rdf:type": "dcat:Dataset",
