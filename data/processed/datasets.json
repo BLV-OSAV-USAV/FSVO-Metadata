@@ -3469,8 +3469,8 @@
         "dct:accessRights": "RESTRICTED",
         "dct:publisher": "BLV-OSAV-USAV-FSVO",
         "dcat:contactPoint": {
-            "schema:email": "tam@blv.admin.ch",
-            "schema:name": "BLV, TGTS, Tierarzneimittel"
+            "schema:name": "BLV, TGTS, Tierarzneimittel",
+            "schema:email": "tam@blv.admin.ch"
         },
         "dct:issued": "2025-01-01",
         "dcatap:availability": "STABLE",
@@ -3488,31 +3488,31 @@
         "bv:personalData": "personalData",
         "bv:typeOfData": "primaryThematicData",
         "bv:archivalValue": "TRUE",
-        "bv:opendata_swiss": {
-            "bv:mustBePublished": "FALSE"
-        },
-        "bv:i14y": {
-            "bv:mustBePublished": "TRUE"
-        },
         "dcat:theme": [
             "agriculture",
             "health"
         ],
         "dcat:landingPage": "https://www.blv.admin.ch/blv/de/home/tiere/tierarzneimittel/antibiotika/ueberwachung.html",
         "dct:spatial": "YES",
-        "dct:temporal": {},
         "dcatap:applicableLegislation": [
             "Tierarzneimittelverordnung"
         ],
         "bv:itSystem": "IS ABV",
+        "bv:opendata_swiss": {
+            "bv:mustBePublished": "FALSE"
+        },
+        "bv:i14y": {
+            "bv:mustBePublished": "TRUE"
+        },
+        "productType": "dataset",
         "businessDataOwner": null,
         "schemaViolations": 3,
         "schemaViolationMessages": [
             "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-9079817', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-7891691', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "None of [{'prov:agent': 'p-20MX3M5T4', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-7891691', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
             "'TRUE' is not of type 'boolean'"
         ],
-        "quality": 1001.75
+        "quality": 1003.75
     },
     {
         "rdf:type": "dcat:Dataset",
