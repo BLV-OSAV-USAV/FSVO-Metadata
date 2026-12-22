@@ -4655,7 +4655,7 @@
         "schemaViolations": 6,
         "schemaViolationMessages": [
             "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-4174328', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-4174328', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "None of [{'prov:agent': 'p-4174328', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-0505829', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
             "'non' is not one of ['', 'none', 'internal', 'confidential', 'secret']",
             "'thematicData' is not one of ['', 'primaryThematicData', 'secondaryThematicData', 'referenceData', 'masterData', 'unstructuredData']",
             "'no' is not of type 'boolean'",
