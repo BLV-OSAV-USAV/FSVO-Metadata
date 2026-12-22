@@ -2825,7 +2825,7 @@
         "schemaViolations": 5,
         "schemaViolationMessages": [
             "'dataOwner' is not one of ['DataOwner', 'dataSteward', 'dataCustodian']",
-            "None of [{'prov:agent': 'p-1XHMH0D35', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1XHMGZCHC', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
+            "None of [{'prov:agent': 'p-1ZSHHTS94', 'dcat:hadRole': 'dataOwner'}, {'prov:agent': 'p-1XHMGZCHC', 'dcat:hadRole': 'dataSteward'}] are valid under the given schema",
             "'thematicData' is not one of ['', 'primaryThematicData', 'secondaryThematicData', 'referenceData', 'masterData', 'unstructuredData']",
             "'yes' is not of type 'boolean'",
             "'agriculture, nantional-economy, territory, health' is not one of ['', 'work', 'construction', 'population', 'education', 'energy', 'finances', 'geography', 'legislation', 'health', 'trade', 'industry', 'crime', 'culture', 'agriculture', 'mobility', 'public-order', 'politics', 'prices', 'territory', 'social-security', 'statistical-basis', 'tourism', 'administration', 'national-economy']"
